@@ -1,0 +1,1 @@
+Majority din mga rmm
