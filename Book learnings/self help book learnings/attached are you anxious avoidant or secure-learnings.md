@@ -41,12 +41,12 @@ tags:
 Every adult has an **attachment style** — a stable pattern governing how they perceive and
 respond to intimacy. There are three:
 
-| Style | Core stance | Prevalence |
-|---|---|---|
-| **Secure** | Comfortable with intimacy; warm and loving | just over 50% |
-| **Anxious** | Craves intimacy; preoccupied; fears the partner won't love them back | ~20% |
-| **Avoidant** | Equates intimacy with loss of independence; minimises closeness | ~25% |
-| *Disorganized* | A rarer fourth category | 3–5% |
+| Style          | Core stance                                                          | Prevalence    |
+| -------------- | -------------------------------------------------------------------- | ------------- |
+| **Secure**     | Comfortable with intimacy; warm and loving                           | just over 50% |
+| **Anxious**    | Craves intimacy; preoccupied; fears the partner won't love them back | ~20%          |
+| **Avoidant**   | Equates intimacy with loss of independence; minimises closeness      | ~25%          |
+| *Disorganized* | A rarer fourth category                                              | 3–5%          |
 
 `Introduction · "The Secure, the Anxious, and the Avoidant" · PDF p. 15`
 
