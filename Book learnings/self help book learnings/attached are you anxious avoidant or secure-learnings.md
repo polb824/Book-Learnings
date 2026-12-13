@@ -1,474 +1,1319 @@
-# Attached — Learnings & Notes
+---
+title: Attached — Learnings
+author: Amir Levine and Rachel Heller
+publisher: Jeremy P. Tarcher/Penguin
+year: 2010
+isbn: 978-1-101-47516-4
+lccn: BF575.A86L / 158.2—dc22
+source_file: Attached Are you Anxious, Avoidant or Secure How the science of adult attachment can help you find – and keep – love (Amir Levine, Rachel Heller) (z-library.sk, 1lib.sk, z-lib.sk).pdf
+type: book-notes
+date_read: 2026-12-13
+tags:
+  - books
+  - psychology
+  - attachment
+  - relationships
+  - dating
+  - communication
+  - conflict-resolution
+---
 
-**Book:** Amir Levine & Rachel Heller, *Attached: The New Science of Adult Attachment and How It Can Help You Find—and Keep—Love* (Jeremy P. Tarcher/Penguin, 2010).
+# Attached — Learnings
 
-**How sources are given:** `Ch. N — "Section heading" (PDF p. X)`. The page numbers are the **page numbers of the PDF you attached (268 pages)**, so you can jump straight to the passage. The book's own internal cross-references ("see page 62") point to the print edition and do not line up exactly with this file.
+> *Attached: The New Science of Adult Attachment and How It Can Help You Find—and Keep—Love*
+> Amir Levine and Rachel Heller — Jeremy P. Tarcher/Penguin, 2010
 
-**Note on wording:** Everything below is a distillation in my own words. Text inside quotation marks is verbatim from the book. This is a study aid, not a substitute for the book.
+> [!important] How to read the citations in this note
+> Every learning is tagged with **Chapter → exact section heading → page**.
+> Example: `Ch. 5 · "A Sensitive Attachment System" · PDF p. 79`.
+>
+> **This edition carries no printed page numbers.** I verified this three ways: the extracted
+> text layer contains no page numerals, the table of contents lists no page numbers, and a
+> rendered page image shows none. It is a small-format ebook (252 × 331 pt). Citations
+> therefore use **PDF page numbers** (1–268), which are exact and reproducible against the
+> supplied file. They will not match a physical copy of the book — for that, locate the
+> chapter and section heading instead.
 
 ---
 
-## 0. The whole book in 12 lines
+## 1. The Core Idea (read this if nothing else)
 
-1. Adult romantic attachment mirrors infant attachment. Three styles: **secure, anxious, avoidant**. — Ch. 1, "The Secure, the Anxious, and the Avoidant" (PDF p. 15)
-2. Just over 50% secure, ~20% anxious, ~25% avoidant, 3–5% a fourth "disorganized" (anxious *and* avoidant) group. — Ch. 1 (PDF p. 15)
-3. The need for a close bond is biological. Dependency is a fact, not a choice or a preference. — Ch. 2, "The Biological Truth" (PDF p. 29)
-4. Your partner is your **secure base**. The more effectively you can depend on each other, the more independent and daring you both become — the "dependency paradox." — Ch. 2 (PDF pp. 25, 31)
-5. **Anxious** = an over-sensitive, easily *activated* attachment system (vigilance, craving closeness, protest behavior). — Ch. 5 (PDF pp. 79–87)
-6. **Avoidant** = an attachment system that is actively *suppressed* with "deactivating strategies." They need attachment as much as anyone; they just work hard not to feel it. — Ch. 6 (PDF pp. 108–113)
-7. **Secure** = a calm system; threat doesn't register, and it can be switched off again at will. — Ch. 7, "When Threat Goes Undetected" (PDF pp. 126–127)
-8. An activated attachment system is **not** passionate love. "Still waters run deep." — Ch. 5 (PDF p. 91)
-9. Anxious + avoidant = the **anxious-avoidant trap**: each partner's coping strategy amplifies the other's insecurity. — Ch. 8 (PDF pp. 141–145)
-10. Secure people have a **buffering effect** — one secure partner raises the functioning and satisfaction of the whole couple. — Ch. 7, "The Secure Buffering Effect" (PDF p. 124)
-11. Styles are **stable but plastic**: ~70–75% stay in the same category, and adult romantic relationships are the main engine of change — in both directions. — Ch. 7 (PDF p. 130)
-12. The skills that make secure people good at relationships are learnable: **effective communication** (Ch. 11) and **five secure conflict principles** (Ch. 12).
+Every adult has an **attachment style** — a stable pattern governing how they perceive and
+respond to intimacy. There are three:
 
----
-
-## 1. Foundations — why attachment explains so much (Ch. 1–2)
-
-### The premise
-
-- Three painful relationship problems that look unrelated (obsessing after two weeks of dating; losing interest and feeling trapped; feeling alone inside a marriage) are all explained by attachment style. — Ch. 1, opening vignettes (PDF p. 11)
-- Attachment theory was built on the **general population**, not on couples in therapy — so it shows what goes *right* as well as what goes wrong, and it labels no style as "pathological." — Ch. 1, "Protest Behavior in the Digital Age" (PDF p. 20)
-- "In romantic situations, we are programmed to act in a predetermined manner." — Ch. 1 (PDF p. 16)
-- Bowlby's insight: evolution selected for people who attach, because being close to someone who cares was a survival advantage. The brain has a dedicated **attachment system** that tracks the availability of attachment figures. — Ch. 1, "Evolutionary Ties" (PDF pp. 18–19)
-- The attachment system shows up as **protest behavior** — the frantic child at the door, and the adult calling the airport after hearing about a plane crash. — Ch. 1 (PDF pp. 18–19)
-- Attachment styles differ in: view of intimacy, handling of conflict, attitude to sex, ability to communicate needs, expectations of the partner. — Ch. 1 (PDF p. 15)
-- Styles are not purely upbringing: genes and life experience count too. — Ch. 1, "Where Do Attachment Styles Come From?" box (PDF p. 16)
-- Attachment styles can change: on average **one in four people change style over a four-year period** — usually without knowing it. The book's goal is to make that change deliberate. — Ch. 1 (PDF p. 17)
-- The authors' method: interviews, observation of couples, and "attachment-based interventions," which they call **Applied Adult Attachment** — usable for daters, new couples, long-term couples, and people going through breakups. — Ch. 1, "From Theory to Practice" (PDF pp. 21–22)
-- Tamara's arc (anxious + avoidant Greg) is the book's origin story; after learning attachment she screens out avoidants and ends up with a secure partner, Tom — a relationship so calm "there were just no crises or dramas to discuss." — Ch. 1 (PDF pp. 12–14, 16–17, 22)
-
-### Dependency is not a bad word
-
-- Karen (on a reality race show) blamed herself for being "too needy" because she wanted Tim to hold her hand under stress. Attachment research says the opposite: when a partner fails to reassure us we are programmed to keep trying for closeness. — Ch. 2 (PDF pp. 24–25)
-- "Most people are only as needy as their unmet needs." Meet needs early and people turn their attention outward. — Ch. 2 (PDF p. 25)
-- Responding early is cheaper than "putting out fires" later; Tim could have helped himself too (he froze before a bungee jump and needed her reassurance). — Ch. 2 (PDF p. 25)
-- Our culture scorns dependency and praises self-sufficiency — the same error that once produced advice against "coddling" infants (Watson's 1920s parenting book), hospital visits through glass, and removal of children from homes. Ainsworth and Bowlby reversed that for children; the adult version of the mistake is still with us. — Ch. 2, "We've Come a Long Way" (PDF pp. 26–27)
-- Infants who were fed but had no attachment figure (institutions, wartime displacement) failed to develop normally — the bond is as essential as food and water. — Ch. 2 (PDF p. 27)
-- Hazan & Shaver's late-1980s "love quiz" in the *Rocky Mountain News* showed adults distribute into the same three styles as infants. Adults can substitute *psychological* availability for physical presence, but the need never goes away. — Ch. 2, "Attachment Needs: They're Not Just for Children" (PDF pp. 27–28)
-- **The codependency myth:** popular advice says happiness must come from within, well-being is not your partner's responsibility, and needing your partner is "addiction." Useful for substance-abuse families, misleading and damaging when applied to all relationships. — Ch. 2, "The Codependency Myth" (PDF pp. 28–29)
-- **Biology:** once attached, two people form one physiological unit — partners regulate each other's blood pressure, heart rate, breathing, hormones. — Ch. 2 (PDF p. 29)
-- **Coan's fMRI study:** married women told they'd receive a mild shock. Alone → hypothalamus lit up; holding a stranger's hand → somewhat reduced; holding their husband's hand → stress barely detectable. The benefit was greatest for the most satisfied wives. — Ch. 2 (PDF pp. 29–30)
-- **The dependency paradox:** the ability to step into the world alone comes from knowing someone is beside you. "If you want to take the road to independence and happiness, first find the right person to depend on and travel down it with them." — Ch. 2 (PDF p. 31)
-- **The strange situation test:** a 12-month-old explores a toy room confidently while her mother is present, falls apart when she leaves, and returns to play once reassured. Presence of an attachment figure = **secure base** = prerequisite for exploration, learning and growth. — Ch. 2 (PDF pp. 32–33)
-- **Feeney's study:** when partners felt their goals were supported they reported higher self-esteem, better mood and a higher likelihood of achieving their goals; when partners were intrusive or unsupportive, people were less open and *downgraded* their goals during the discussion. — Ch. 2 (PDF pp. 33–34)
-- **Baker's study:** with mild hypertension, time with a satisfying partner lowers blood pressure; in an unsatisfying marriage, contact with the partner *raises* it and it stays elevated while in proximity. A partner who can't meet your attachment needs costs you emotional **and** physical health. — Ch. 2 (PDF pp. 34–35)
-
----
-
-## 2. Step one — what is my style? (Ch. 3)
-
-- The self-test is a modified **ECR** (Experience in Close Relationships) questionnaire by Brennan, Clark & Shaver (1998), adapted from Fraley, Waller & Brennan's ECR-R. — Ch. 3 (PDF pp. 39, 44)
-- Scoring: Column A = anxious, B = secure, C = avoidant. The more boxes, the stronger the style. — Ch. 3, Scoring Key (PDF pp. 44–45)
-- Style summaries given by the authors:
-  - **Anxious:** wants great closeness, fears the partner doesn't want the same; relationships consume emotional energy; hypersensitive to small shifts in the partner's mood (often accurately, but taken too personally); gets upset easily, acts out, says things they regret. With enough security and reassurance the preoccupation largely melts away. — Ch. 3 (PDF p. 45)
-  - **Secure:** warm and loving by default; enjoys intimacy without over-worrying; communicates needs and reads the partner's cues well; shares successes and problems; shows up in times of need. — Ch. 3 (PDF p. 45)
-  - **Avoidant:** independence and self-sufficiency are paramount; wants closeness but is uncomfortable with too much of it; doesn't worry much about rejection; doesn't open up, so partners complain of emotional distance; on high alert for control or intrusion. — Ch. 3 (PDF p. 45)
-- If you score high on two styles, use the **two dimensions** instead:
-  1. comfort with intimacy/closeness (i.e., intimacy *avoidance*), and
-  2. anxiety about the partner's love and attentiveness (preoccupation).
-  Low avoidance + low anxiety = secure; low avoidance + high anxiety = anxious; high avoidance + low anxiety = avoidant; high on both = the rare disorganized group. — Ch. 3, "What If I'm Still Not Sure?" (PDF pp. 46–48)
-- **Where the categories come from:** babies (9–18 months) in the strange situation test.
-  - Anxious baby: extremely distressed on separation, ambivalent on reunion (happy *and* angry), slow to calm, then pushes mother away and cries again.
-  - Secure baby: distressed, then quickly reassured and back to play.
-  - Avoidant baby: appears unmoved, ignores mother on return — but heart rate and cortisol are as elevated as the distressed babies'. The calm is a façade. — Ch. 3, "Out of the Mouths of Babes" (PDF pp. 48–49)
-- Attachment styles are "stable but plastic." — Ch. 3 (PDF p. 39)
-
----
-
-## 3. Step two — reading other people (Ch. 4)
-
-- Most people give away their style in ordinary behavior and speech; you don't need a quiz. — Ch. 4 (PDF p. 50)
-- The core reframe in dating: shift from "Does he/she like me?" to **"Is this someone I should invest in emotionally? Is s/he capable of giving me what I need?"** — Ch. 4 (PDF p. 50)
-- Your objectivity is compromised when you're excited; pay equal attention to *all* messages early on. — Ch. 4 (PDF pp. 50–51)
-- Partner questionnaire: three groups, 11 items each (A = avoidant, B = secure, C = anxious), each scored 1–3. 11–17 = very low, 18–22 = moderate, 23–33 = high. A score of 23+ indicates a strong likelihood of that style. — Ch. 4 (PDF pp. 52–62)
-- **Avoidant partner markers (Group A):** mixed signals; prizes independence and looks down on neediness; devalues you or past partners (even "jokingly"); uses emotional/physical distancing strategies (separate beds, solo vacations, unclear plans, walking ahead of you); emphasizes boundaries ("MY friends/family — keep out"); unrealistically romantic view of relationships; mistrustful, fears being taken advantage of; rigid rules and uncompromising preferences; needs to get away or "explodes" during disagreements; doesn't make intentions clear; can't talk about what's going on between you. — Ch. 4 (PDF pp. 53–55)
-- **Secure partner markers (Group B):** reliable and consistent (phones when s/he says, keeps promises or explains); makes decisions *with* you; flexible view of relationships; communicates relationship issues well; can reach compromise in arguments; not afraid of commitment or dependency; doesn't treat a relationship as hard work; closeness creates more closeness (no cold feet after intimacy); introduces friends and family early; expresses feelings naturally ("I love you" generously); doesn't play games or keep score. — Ch. 4 (PDF pp. 56–59)
-- **Anxious partner markers (Group C):** wants a lot of closeness; expresses insecurities and worries about rejection; unhappy when not in a relationship; plays games to keep your attention (acts distant, pretends to be busy); has difficulty explaining what's wrong and expects you to guess; acts out instead of resolving problems; takes things personally ("You don't love me anymore"); lets you set the tone and pace. — Ch. 4 (PDF pp. 60–61)
-- **Interpretation notes:** with avoidants you can't take closeness for granted, and everyday conversations become negotiations for space; avoidants hardly ever date each other (they lack "the glue"). With secures, intimacy becomes a given. With anxious partners, calming their fears is very doable and buys you a devoted partner whose sensitivity becomes an asset. — Ch. 4, scoring commentary (PDF pp. 63–64)
-- **The five Golden Rules:**
-  1. *Does s/he seek intimacy and closeness?* This is the number-one question; everything else follows from it. No → avoidant. Yes → secure or anxious. Let go of personality stereotypes (a cocky person can crave closeness; a nerdy one can be intimacy-averse). Judge the *behavior* in context (not meeting the kids may be legitimate early on; after two years, with no explanation and no other inclusion, it's keeping you at bay).
-  2. *How preoccupied is s/he with the relationship, and how sensitive to rejection?* Yes → anxious.
-  3. *Don't rely on one "symptom."* Look for a coherent pattern across behaviors and attitudes.
-  4. *Assess the reaction to effective communication.* Secure → understands and accommodates. Anxious → welcomes the intimacy and becomes more direct. Avoidant → uncomfortable, and responds with "You're too sensitive/demanding/needy," "I don't want to talk about it," "Stop analyzing everything!", "What do you want from me?", "Geez, I said I was sorry," or briefly concedes then disregards your needs again.
-  5. *Listen and look for what is not said or done.* Rob's girlfriend didn't reply to "I hope this is the first of many new years together" — they split two months later. Jim changed the subject when Pat said last-minute plans made her insecure, and kept calling last minute. What goes unsaid speaks loudly.
-  — Ch. 4, "The Golden Rules for Deciphering Attachment Styles" (PDF pp. 64–67)
-- **How each style explains being single** (useful diagnostic): anxious people feel something is wrong with *them*; secures are realistic; avoidants blame external circumstances (haven't met "the one"). — Ch. 4, workshop case 4 (PDF p. 73)
-- Workshop cases: Barry (avoidant — even his language creates distance: "her kids"), Bella (secure — coached her boyfriend in bed, a model of direct communication), Janet (anxious — treats relationships as rare and fragile, games to avoid exposure), Paul (avoidant — yearning for "the one" plus devaluing Amanda once close), Logan (secure — forthcoming, no game-playing, comfortable saying "I love you" first), Suzanne (anxious — craves intimacy, repeatedly burned, no way to assess partners). — Ch. 4, "Deciphering Attachment Styles Workshop" (PDF pp. 70–76)
-
----
-
-## 4. The anxious style (Ch. 5)
-
-### How the system works
-
-- Emily, a psychiatry resident, was labelled with "masochistic borderline personality traits" during a relationship with a mixed-signals actor, David. It was simply an **activated attachment system**. — Ch. 5 (PDF pp. 78–79, 82)
-- Anxious people have a **supersensitive attachment system**: the slightest hint that something is wrong activates it, and it cannot be calmed without a clear signal from the partner that the relationship is safe. — Ch. 5, "A Sensitive Attachment System" (PDF p. 79)
-- **Fraley & Niedenthal "morph movie" study:** anxious participants detected the offset and onset of emotional expressions earlier than others — genuinely more vigilant and sometimes more accurate. But they also **jump to conclusions**; their advantage appeared only when the experiment forced them to wait and gather more information. Practical lesson: *wait a little longer before reacting* and your sensitivity becomes a superpower; shoot from the hip and you misjudge and hurt yourself. — Ch. 5 (PDF pp. 79–80)
-- **Activating strategies** — thoughts and feelings that compel you to seek closeness: thinking about the mate constantly, difficulty concentrating; remembering only their good qualities; putting them on a pedestal; anxiety that lifts only on contact; believing this is your only chance at love; believing you shouldn't let go even though you're unhappy ("He can change," "All couples have problems"). — Ch. 5 (PDF p. 81)
-- **Protest behavior** — any action that tries to reestablish contact and get a response:
-  - excessive attempts to reestablish contact (repeated calls/texts, waiting for calls, loitering near their workplace);
-  - withdrawing (silent treatment, turning your back);
-  - keeping score (timing how long they took to call back);
-  - acting hostile (eye-rolling, walking out — can escalate to violence);
-  - threatening to leave while hoping they'll stop you;
-  - manipulations (acting busy/unavailable);
-  - making them jealous (lunch with an ex, singles bars, mentioning who hit on you).
-  — Ch. 5 (PDF pp. 86–87)
-- Protest behavior and activating strategies can continue long after the partner is gone — that is what heartache is: a biological system programmed to win them back, running on its own schedule. — Ch. 5 (PDF p. 87)
-- **Gillath, Bunge, Wendelken, Shaver & Mikulincer fMRI study:** when anxious women thought about negative scenarios (conflict, breakup, death of partner), emotion-related brain areas lit up more, while regulation areas such as the orbitofrontal cortex were *less* activated — i.e. stronger reaction to loss **and** less capacity to turn it off. — Ch. 5 (PDF pp. 87–88)
-- **Comfort zone vs danger zone:** when reassurance arrives early, the system calms (Ryan needed one text from Shauna to get back on track). Without it, worries quadruple and it takes far more than a text to calm down. Being attuned early saves enormous energy later. — Ch. 5, "Living in the Comfort Zone: Ryan and Shauna" (PDF pp. 84–86)
-
-### Why anxious people end up with avoidants
-
-- **The gravitational pull:** Pietromonaco & Carnelley found avoidants prefer anxiously attached partners; Simpson found anxious women more likely to date avoidant men. Each style confirms the other's worldview — the avoidant feels strong and independent, the anxious gets confirmation that they want more intimacy than their partner can give. — Ch. 5 (PDF pp. 89–90)
-- **The emotional roller coaster:** mixed signals activate the system; a romantic gesture produces elation; then ambiguity returns. Over time you start equating anxiety, preoccupation, obsession and brief bursts of joy with love — **mistaking an activated attachment system for passion**. — Ch. 5 (PDF pp. 90–91)
-- "Remember, an activated attachment system is not passionate love… True love, in the evolutionary sense, means peace of mind." — Ch. 5 (PDF p. 91)
-- **The law of large numbers** — avoidants are over-represented in the dating pool because: (1) they end relationships more often (e.g. higher re-divorce rates) and "get over" partners fast; (2) secures settle down and rarely reappear; (3) avoidants don't date each other (one study of dating couples found zero avoidant–avoidant pairs). So the people you meet are far more likely to be avoidant than the 25% base rate suggests. — Ch. 5 (PDF pp. 92–93)
-- **The secure paradox:** secures are honest, consistent and unambiguous, so your attachment system stays calm — and because you equate activation with love, you conclude "the spark is missing" and let the ideal partner pass. Chloe turned down a secure catch (Trevor) for lack of "spark," married a man who put her down, and only later learned to value calm. — Ch. 5 (PDF pp. 93–95)
-- "Don't let emotional unavailability turn you on." — Ch. 5 (PDF p. 95)
-- **Why common dating advice backfires:** "don't be too available, say you're busy, wait for him to call, act mysterious" does make you more attractive — *to avoidants*. It teaches you to ignore your needs and let the other person set the closeness dial. It's also an act; avoidants detect it, and when you finally show your real needs they disengage. You lose either way. — Ch. 5, "What Happens When You Follow Common Dating Advice?" (PDF pp. 95–96)
-- **Attachment stereotyping warning:** avoidance ≠ masculinity, anxiety ≠ femininity. Most men and most women are secure; plenty of men are anxious and plenty of women avoidant. — Ch. 5, box (PDF p. 103)
-
-### Coaching session for the anxious (five steps)
-
-1. **Acknowledge and accept your true relationship needs.** Your needs for intimacy, availability and security are legitimate — not good or bad, simply yours. Don't feel guilty for being "needy." Then assess dates on whether they can meet those needs, instead of how you can change yourself to please them. — Ch. 5 (PDF p. 97)
-2. **Recognize and rule out avoidant prospects early.** *Smoking guns* — signals highly indicative of avoidance:
-   - sends mixed messages about feelings or commitment;
-   - longs for an ideal relationship but hints it won't be with you;
-   - desperately wants "the one" yet always finds a fault that makes commitment impossible;
-   - disregards your emotional well-being, and keeps disregarding it when confronted;
-   - calls you "too needy/sensitive/overreacting," invalidating your feelings;
-   - ignores things you say that inconvenience them, or changes the topic;
-   - answers "as in a court of law" — facts only, feelings ignored;
-   - your messages don't get across despite your best efforts.
-   It isn't specific behaviors but an *emotional stance*: ambiguity plus the message that your emotional needs don't matter. — Ch. 5 (PDF pp. 97–98)
-3. **Be your authentic self and use effective communication.** Expressing needs achieves two things: authenticity (itself highly attractive) and early information about whether the partner can meet them. Janet let her ex Brian set the pace "so as not to scare him away"; the relationship fizzled and he disappeared without a breakup talk. Stated plainly ("I need to know you are there for me… I don't want to hide my wish to spend time with you"), she'd either have learned he couldn't, or he'd have known exactly what was expected. — Ch. 5 (PDF pp. 98–100)
-4. **The abundance philosophy.** Assume there are many wonderful potential partners. Date several people without settling early; this desensitizes your attachment system (it can't be activated by one person when it's busy assessing many) and preserves your objectivity. Nicky went from rarely lasting a few weeks to meeting many prospects: unsuccessful dates stopped feeling like proof of a deep flaw in her, disengaging men became easy to drop, and she obsessed less — and ended up in the happiest relationship among her friends. — Ch. 5 (PDF pp. 100–103)
-5. **Give secure people a chance.** Expect boredom at first; calm feels like lack of attraction to an anxious person. Hold out a little longer. — Ch. 5 (PDF p. 103)
-
----
-
-## 5. The avoidant style (Ch. 6)
-
-### What it really is
-
-- Chris McCandless (Into the Wild) is the book's metaphor for the avoidant "lonesome traveler": idealized self-sufficiency, contempt for dependency, and a final journal entry — "Happiness only real when shared." — Ch. 6, "The Lonesome Traveler" (PDF pp. 105–106)
-- Avoidance evolved as a survival strategy in harsh environments (detach, compete for scarce resources) — a survival advantage for the species, not for the individual. Avoidants are less happy and less satisfied in relationships, but they don't have to be "slaves to evolutionary forces." — Ch. 6, box (PDF pp. 106–107)
-- **Avoidants do have attachment needs.** Six independent studies measured how fast people recognized flashed words. Avoidants were *faster* to register partner-related negatives ("need," "enmeshed") and *slower* to register their own attachment worries ("separation," "fight," "loss"). When distracted by a second task, they responded to separation/loss/death words as fast as everyone else — their repression is effortful, and their real feelings surface when they're caught off guard. — Ch. 6 (PDF pp. 108–109)
-- Under severe stress (divorce, a severely disabled child, military trauma), avoidants' defenses break down and they look and behave like anxious people. — Ch. 6 (PDF p. 109)
-- The avoidant compromise is "together but apart": connected but always keeping mental distance and an escape route; a deep-rooted aloneness even inside a relationship. — Ch. 6 (PDF pp. 110–111)
-
-### Deactivating strategies (the everyday toolkit)
-
-Any behavior or thought used to squelch intimacy. The more you use them, the more alone and unhappy you become. — Ch. 6 (PDF pp. 112–113)
-
-- Saying/thinking "I'm not ready to commit" — while staying together, sometimes for years.
-- Focusing on small imperfections in the partner (how s/he talks, dresses, eats) and letting them block romantic feelings.
-- Pining after an ex (the "phantom ex").
-- Flirting with others.
-- Not saying "I love you" while implying you have feelings.
-- Pulling away when things are going well (not calling for days after an intimate date).
-- Forming relationships with an impossible future (e.g. someone married).
-- "Checking out mentally" when your partner talks.
-- Keeping secrets and leaving things foggy.
-- Avoiding physical closeness (separate beds, no sex, walking several strides ahead).
-
-### Thought patterns that keep avoidants out in the cold
-
-- **Mistaking self-reliance for independence.** Joe's father's mantra "You can only count on yourself" left him isolated; studies link belief in self-reliance to low comfort with intimacy. Avoidants who prize self-reliance score lowest on every measure of closeness: less self-disclosure, less comfort with intimacy, less help-seeking. Over-rating self-reliance cuts you off from a lifeline and from the joy of being part of something bigger. — Ch. 6 (PDF pp. 113–114)
-- **Seeing the worm instead of the apple.** Mikulincer, Florian & Hirschberger's diary study found avoidants rated their partner less positively than non-avoidants — *even on days the partner's behavior was supportive and warm*. Carole left Bob after nine months of cataloguing his flaws; once he was gone and the intimacy threat removed, her defenses lifted and she mourned him as the best partner she'd ever had. — Ch. 6 (PDF pp. 114–116)
-- **Poor cue-reading.** Avoidants train themselves not to care how the partner feels. Simpson & Rholes's empathic-accuracy study: avoidants were *less* accurate than anxious people at reading their partner's thoughts and feelings (e.g. reading a partner as "indifferent" when she was upset). John Gray's story of misreading his wife's pain as anger — and only connecting once she said "Stop, please don't leave… This is when I need you most" — shows how a secure working model can be invoked by one clear, effective communication. — Ch. 6, "Caution: Read the Signs" (PDF pp. 116–117)
-- **The phantom ex.** Once distance makes intimacy safe again, love and admiration return; the ex is put on a pedestal, you can't recall why you left, and the fixation blocks new relationships (even when you'd never actually reunite). — Ch. 6 (PDF pp. 118–119)
-- **The power of "the one."** A sudden "chilling effect" after real closeness — noticing the way s/he eats, feeling suffocated — is a deactivating strategy, not evidence that you aren't in love enough. The cycle repeats with each new date while you wait for the person who will make connection effortless. — Ch. 6 (PDF p. 119)
-
-### Can avoidants change?
-
-- Being avoidant is not a self-sufficient life; it's a life of constant struggle suppressing a powerful attachment system. But avoidants overwhelmingly blame external circumstances (wrong people, no "one," partners who want to tie them down), rarely look inward, and rarely seek help — so change is unlikely until they do. Low points (severe loneliness, a life-altering event) can open the door. — Ch. 6 (PDF pp. 119–120)
-
-**Eight things to start doing today:**
-
-1. **Learn to identify deactivating strategies — and don't act on the impulse.** When the sudden feeling "s/he isn't right for me" appears, ask whether it's your attachment system making you step back.
-2. **De-emphasize self-reliance; focus on mutual support.** When your partner has a secure base and you don't need to distance, you both look outward — you become *more* independent and your partner less needy.
-3. **Find a secure partner.** Secures tend to make anxious and avoidant partners more secure; an anxious partner will exacerbate your avoidance.
-4. **Be aware of your tendency to misinterpret behavior.** Look for a more plausible, charitable reading; trust that your partner has your best interests at heart.
-5. **Keep a relationship gratitude list.** Each evening, list at least one way your partner contributed to your well-being that day.
-6. **Nix the phantom ex.** Recall how critical you were of that relationship and how leery of commitment you were.
-7. **Forget about "the one."** Soul mates exist, but you have to be an active participant: choose someone out of the crowd, let them close, and *make* them your soul mate.
-8. **Adopt the distraction strategy.** Avoidants access loving feelings more easily when distracted (hiking, sailing, cooking together) — use it to lower your guard during time together.
-— Ch. 6, "Coaching Session" (PDF pp. 120–122)
-
----
-
-## 6. The secure style (Ch. 7)
-
-### The secure buffering effect
-
-- Secure attachment is the best predictor of relationship happiness. Keelan, Dion & Dion followed 100+ dating students for four months: secures maintained satisfaction, commitment and trust; insecure students declined on all three. — Ch. 7 (PDF pp. 123–124)
-- Observers rating couples' interactions found secure–secure couples and **mixed couples (one secure partner)** did not differ — both had less conflict and better functioning than insecure dyads. One secure partner raises the other toward security. — Ch. 7 (PDF p. 124)
-- Secures aren't identifiable by personality or looks: Aaron is an introverted engineer, Brenda a social hub, Gregory an outgoing divorced father. What distinguishes them is something less visible. — Ch. 7 (PDF pp. 124–125)
-- **Janet & Stan:** Janet attacked her husband Stan out of work dread; he responded without animosity, named what was happening ("I understand you're frightened… but this isn't the best way to encourage me"), and drove her to work. Had he counterattacked, "World War III" would have broken out. — Ch. 7 (PDF pp. 125–126)
-
-### When threat goes undetected
-
-- Word-recognition studies: secures have more unconscious access to love/hugs/closeness and less to danger/loss/separation — and unlike avoidants, they *still* don't react to threat words when distracted. They don't have to repress these ideas; they simply aren't worried. When explicitly asked to think about separation and loss they did become nervous (skin conductance), but when told to stop, arousal dropped abruptly back to normal. — Ch. 7 (PDF pp. 126–127)
-- **Secure traits:** great conflict busters (no need to be defensive or punish); mentally flexible (not threatened by criticism, willing to revise beliefs); effective communicators; not game players; comfortable with closeness and unconcerned about boundaries; quick to forgive (assume good intentions); treat sex and emotional intimacy as one; treat partners like royalty; confident they can improve the relationship; feel responsible for the partner's well-being. — Ch. 7 (PDF pp. 127–128)
-- Life with a secure person has no "relationship dance" (one approaches, the other retreats to hold distance fixed); instead closeness grows, emotions are discussed coherently and empathically, and the partner is wrapped in an emotionally protective shield. — Ch. 7 (PDF p. 128)
-
-### Where security comes from
-
-- Bowlby thought secure attachment came from sensitive, responsive parents and carried into adulthood. The evidence is weaker than assumed:
-  - Atkinson's 2000 meta-analysis (41 studies, 2,000+ parent–child pairs) found a **weak but significant** link between maternal sensitivity and child security. Other factors that raise the odds of a secure child: easy temperament, low maternal stress/depression, marital satisfaction, social support, fewer hours with non-parental caretakers. — Ch. 7 (PDF p. 129)
-  - **Genes matter:** identical twins are much more likely to share an attachment style than fraternal twins. — Ch. 7 (PDF p. 129)
-  - Infant-to-adult continuity is weak at best (three studies found no correlation, two found a significant one). — Ch. 7 (PDF pp. 129–130)
-- **A mosaic, not a single source:** early parenting, genes, and adult romantic experience. ~70–75% of adults stay in the same category; the rest change — and researchers attribute that change to adult romantic relationships powerful enough to revise our basic beliefs about connectedness. It can go both ways: secures can become less secure, insecure people can become more secure. — Ch. 7 (PDF p. 130)
-- **Providing a secure base** (Feeney & Thrush, 2010) rests on three behaviors: **be available** (respond sensitively to distress, allow dependence, check in, comfort); **don't interfere** (support behind the scenes, leave them the initiative, don't take over or undermine confidence); **encourage** (accept their growth goals, boost self-esteem). — Ch. 7 (PDF pp. 130–131)
-
-### Choosing a partner, the secure way
-
-- Secures believe many potential partners could be responsive, know they deserve love, and automatically lose interest in inconsistent or evasive people. — Ch. 7 (PDF p. 132)
-- Tanya (28): screened out the only two men who waited two days to call; the men she likes "call immediately the next day." Crucially, she reads a partner's disrespect as evidence about *his* capacity, not about her worth — the opposite of the anxious pattern of second-guessing herself and giving wrong people second, third, fourth chances. When in doubt, secures use effective communication and watch the response. — Ch. 7 (PDF pp. 132–133)
-- Secure dating principles: spot smoking guns early and treat them as deal breakers; communicate needs from day one; believe there are many potential partners; never take blame for a date's offensive behavior; expect respect, dignity and love. — Ch. 7 (PDF p. 133)
-
-### Are secures immune?
-
-- No. Secures date and marry all styles, and can stay too long. Nathan endured eight years of Shelly's tantrums, an assault and affairs because secures see the partner's well-being as their responsibility; Mikulincer & Shaver note secures are more likely to forgive and to give benign explanations for hurtful behavior. — Ch. 7 (PDF pp. 134–136)
-- But security is also contagious in the right direction: Simpson, Rholes, Campbell & Wilson found anxiously attached women moved toward security during the transition to parenthood when they perceived their spouses as available, supportive and accepting during pregnancy — the adult version of Ainsworth's "secure mother" who senses distress before it becomes a full-blown fit. — Ch. 7 (PDF pp. 134–135)
-- **Warning signs that you've gone too far:** feeling agitated, worried or jealous (anxious traits), or hesitating to express feelings, becoming less trusting, or starting to play games (avoidant traits) — usually a sign you're with the wrong person or that loss/illness/divorce has shaken your foundation. "Just because you can get along with anyone doesn't mean you have to." — Ch. 7 (PDF pp. 136–137)
-
----
-
-## 7. When styles clash — the anxious-avoidant trap (Ch. 8)
-
-- **Three fights that aren't about what they seem:**
-  - *The washing machine:* Mark (anxious) wants a machine; Janet (avoidant) doesn't. The real issue is that Janet does laundry at her sister's all weekend — she grabs opportunities to be alone; his wish is for closeness. — Ch. 8 (PDF pp. 139–140)
-  - *The Vermont B&B:* Susan wants one big bed, Paul wants twin beds "for the view." Context: Paul hates cuddling and Susan feels rejected — her "extreme" insistence is an unmet need for closeness. — Ch. 8 (PDF p. 140)
-  - *Facebook:* Naomi (anxious) wants Kevin to unfriend exes; Kevin (avoidant) screens her calls and calls her jealous. Neither behavior is inherently right or wrong; the real dispute is how close and committed they want to be. — Ch. 8 (PDF p. 141)
-- Research repeatedly shows that met and reciprocated intimacy raises satisfaction; incongruent intimacy needs lower it substantially, and the disagreement eventually dominates all dialogue. You fall into the trap unawares, and it's hard to break free. — Ch. 8 (PDF pp. 141–142)
-- **The mechanism:** anxious people cope with threat by *activating* (getting closer); avoidants cope by *deactivating* (distancing). The closer the anxious pushes, the more distant the avoidant acts, and each reaction reinforces the other. Both stay in the relationship "danger zone." — Ch. 8 (PDF p. 142)
-- **Six telltale signs:**
-  1. The roller-coaster effect — brief highs of extreme closeness, then withdrawal, then renewed dissatisfaction.
-  2. The emotional counterbalancing act — avoidants feel independent and powerful only relative to a partner who feels needy and incapable (a main reason avoidants rarely date each other).
-  3. Stable instability — the relationship lasts, but with chronic dissatisfaction and never the intimacy both can live with.
-  4. "Are we really fighting about this?" — fights are about the amount of intimacy, not the washing machine.
-  5. Life in the inner circle as the enemy — treated worse, not better, once you're closest.
-  6. Experiencing the trap — knowing it's wrong but feeling too connected to leave.
-  — Ch. 8 (PDF pp. 144–145)
-- **Why the differences are so hard to reconcile:**
-  - They spill into every area of life (sleep, money, children, illness), and the gap widens with each new development. — Ch. 8 (PDF pp. 145–146)
-  - Conflict stays unresolved because *resolution itself creates intimacy* — which the avoidant unconsciously wants to avoid; so avoidants grow more hostile and distant as arguments progress. — Ch. 8 (PDF p. 146)
-  - With every clash the anxious partner loses ground: they get overwhelmed, say extreme things, then calm down, flood with positive memories, and reach out — only to meet hostility, because avoidants switch off attachment memories and recall the worst. The anxious partner ends up pleading just to return to an unsatisfactory status quo. — Ch. 8 (PDF pp. 146–147)
-
----
-
-## 8. Escaping the trap (Ch. 9)
-
-- **Stability with plasticity + security priming:** recalling a past relationship with a secure person, or being inspired by a secure role model, helps people adopt secure ways. As style shifts toward security, people behave more constructively and enjoy better mental and physical health. — Ch. 9 (PDF pp. 148–149)
-- **Build an integrated secure role model:** mentally review people in your life (parent, sibling, colleague, friend) who are secure; recall specific images of how they interact — what they say, what they ignore, how they respond when a partner is down. Summarize the characteristics you want to adopt. — Ch. 9 (PDF pp. 148–150)
-- **Your pet can be a secure role model:** we overlook a pet's misdemeanors, don't assume malicious intent, hold no grudges, greet them warmly after a hard day, and stick by them. Tap into that as a secure resource. (Suzanne Phillips) — Ch. 9 (PDF pp. 149–150)
-- **Working model** = your basic belief system about romantic relationships: what activates you, what shuts you down, your expectations. — Ch. 9 (PDF p. 150)
-- **The relationship inventory** (do it alone, column by column): (1) names of all past and present partners; (2) what the relationship was like and its recurrent patterns; (3) situations that triggered activation/deactivation; (4) your reactions (thoughts, feelings, actions); (5) which attachment principles were at play; (6) how those working models cost you; (7) new secure ways to handle it, using a secure role model. Memory research supports this: each recall re-edits the memory, so re-examining past relationships through an attachment lens lets you revise beliefs built on them. — Ch. 9 (PDF pp. 150–153)
-- **Common anxious thoughts/emotions/actions** (for column 4): mind reading ("s/he's leaving me"); "I'll never find anyone else"; all-or-nothing thinking; "s/he can't treat me this way — I'll show him/her!"; needing to talk *right now*; remembering only the good after calming down and only the bad while fighting. Emotions: sad, angry, fearful, resentful, hopeless, jealous, hostile, guilty, self-loathing, restless, humiliated, rejected, unloved, misunderstood. Actions: act out, reestablish contact at any cost, pick a fight, wait for them to make the first move, threaten to leave, act hostile, make them jealous, act busy, withdraw, manipulate. — Ch. 9 (PDF pp. 153–155)
-- **Common avoidant thoughts/emotions/actions:** "I knew s/he wasn't right for me"; "s/he's taking over my life"; "I feel suffocated"; "If s/he were 'the one' this wouldn't happen"; "When I was with (phantom ex) this wouldn't have happened"; malicious-intent attributions; "s/he just wants to tie me down"; fantasizing about others; "I'll be better off on my own"; "Ugh, s/he's so needy." Emotions: withdrawn, pressured, unappreciated, aloof, empty, self-righteous, contemptuous, scornful, distrustful. Actions: act out, get up and leave, belittle, make critical remarks, withdraw, minimize physical contact, keep emotional sharing minimal, stop listening. — Ch. 9 (PDF pp. 155–157)
-- **Attachment principles at play** (column 5): anxious — protest behavior, activating strategies, pedestalizing, feeling small, remembering only the best after a fight, mistaking activation for love, living in the danger zone, addiction to highs and lows. Avoidant — deactivating strategies, mistaking self-reliance for independence, inflating yourself and putting the partner down, seeing only the negative, assuming malicious intent, disregarding cues, phantom ex, "the one," repressing loving feelings. — Ch. 9 (PDF pp. 157–158)
-- **Secure principles to adopt** (column 7): be available; don't interfere; act encouragingly; communicate effectively; don't play games; treat your partner's well-being as your responsibility; wear your heart on your sleeve; maintain focus on the problem; don't generalize during conflict; douse the flame before it becomes a forest fire. — Ch. 9 (PDF p. 158)
-- **ADP (attachment-designated person):** a family member, close friend or therapist who knows your patterns and can reality-check you when activation/deactivation clouds your judgment. — Ch. 9 (PDF p. 158)
-- **Case — the text message that saved the day (Georgia & Henry):** Georgia (anxious) called and texted during the workday; Henry (avoidant) ignored or answered curtly, then felt resentful. After both did the inventory, Henry realized that dismissing her dependency was making things worse, and Georgia realized her protest behavior was *distancing* him. Solution: Henry sends a prewritten "thinking of you" text whenever he thinks of her. She calmed down and concentrated better; he felt less resentful — and saw, via his boss's marriage, how a secure base advances a career. — Ch. 9 (PDF pp. 160–165)
-- **Case — the toothpaste incident (Sam & Grace):** Sam (avoidant) invited Grace to move in, then felt suffocated by her things and exploded over a squeezed toothpaste tube. His inventory revealed years of living alone and self-sufficiency being challenged; hers revealed how she interpreted his difficulty as rejection. Solution: a six-month sublet "buffer zone" for her art and hobbies. Knowing she had an alternative stopped him feeling suffocated; she barely used it, and after six months they had adjusted. — Ch. 9 (PDF pp. 165–169)
-- **Make it ongoing:** enter new concerns into the inventory as they arise, and also make time for fun and physical closeness. Sue Johnson's EFT work shows that creating true security — recognizing you are emotionally dependent on your partner on every level — is the best way to improve a romantic bond. In a secure relationship both win: the anxious get closeness, the avoidant gets independence. — Ch. 9 (PDF p. 170)
-- **If security isn't reached:** the clash is built in and won't disappear. Knowing that is power — you're not crazy, and the problem isn't your fault. The non-avoidant partner is the one constantly rejected, and starts to blame themselves and feel inadequate; understanding that the avoidant will find contention and withdraw *with anyone* ends that self-blame. — Ch. 9 (PDF pp. 170–171)
-- "Indifference does not connote security": avoidants suppress their needs and report being less happy in relationships — while blaming the partner. — Ch. 9 (PDF p. 171)
-- **Alana & Stan:** stability only while Stan worked constantly and weekends were separate; every romantic getaway was cancelled at the last minute, followed by a big fight. Alana never grasped that the fights were about a barrier, not about vacations. — Ch. 9 (PDF pp. 171–172)
-- **Pragmatic acceptance strategies** (for those who choose to stay): admit certain areas will never change and stop urging change; stop taking the pushing-away personally; do on your own what you expected to do together; pursue activities with like-minded friends; be thankful for what the partner does do and overlook what they don't. Examples: Doug stopped raging when his wife came home late and made home a place she'd want to return to; Natalie started making her own weekend plans and welcomes him if he joins; Janis accepted that Larry won't co-parent and stopped expecting it. The compromise is real but **wholly one-sided**. — Ch. 9 (PDF pp. 172–173)
-- **Do we recommend it?** "It depends." If you want to stay despite unresolvable clashes, it's the only way to live in relative peace — lower satisfaction than clash-free couples, higher than reliving the fights forever. If the relationship is new or uncommitted and already full of intimacy collisions, think hard: this is not a normal couple problem that resolution can fix. — Ch. 9 (PDF p. 174)
-
----
-
-## 9. When abnormal becomes the norm — breaking up (Ch. 10)
-
-- **Marsha & Craig** (Marsha anxious, Craig avoidant): early "dates" that were group events; refusing to acknowledge the relationship in public; devaluing remarks; unfavourable comparisons with the "phantom ex" Ginger; a marriage she had to push for; a disastrous honeymoon. She stayed for years because he was intermittently affectionate and because each attempt to leave was met with "I love you." — Ch. 10 (PDF pp. 176–181)
-- The dynamic: Craig's inflated self-esteem fed off Marsha's growing self-doubt; every moment of closeness was followed by distancing. — Ch. 10 (PDF p. 181)
-- **Sex as a distancing tool:** avoidants may focus on the act while skipping holding and cuddling, impose rules like "no kissing," have sex rarely or never, or fantasize about others (as a deactivating strategy, not a shared adventure). Shaver & Schachner found avoidants more readily make a pass at someone else's partner; Brassard, Lussier & Shaver found avoidant men and women have less sex — and even less when their partner is anxious, because the anxious partner's demand for physical closeness makes the avoidant withdraw further. Anxious partners use sex for affirmation and as a barometer of attractiveness — a near-inevitable clash. — Ch. 10 (PDF pp. 181–182)
-- **Life in the inner circle:** Craig treated Marsha *worst* precisely because she was closest. Signs you've become "the enemy":
-  - you're ashamed to let friends and family know how you're treated;
-  - you're surprised when others call your partner sweet or considerate;
-  - you listen in on their conversations to learn what's going on;
-  - your partner consults others rather than you on important issues;
-  - in an emergency you're unsure they'd drop everything;
-  - impressing strangers matters more to them than treating you well;
-  - you're surprised to see friends treated considerately by their partners;
-  - you're the person most likely to be insulted or put down;
-  - your emotional and physical health are low on their priority list.
-  "Your only crime has been to become too close to someone who can't tolerate it." — Ch. 10 (PDF pp. 183–184)
-- **The royal inner circle does exist:** your well-being comes second to none; you're confided in first; your opinion matters most; you feel admired and protected; your need for closeness is rewarded with more closeness. Over 50% of the population is secure, so this is not rare. — Ch. 10 (PDF pp. 184–185)
-- **Smoking guns in Marsha's story** (all within the first weeks/months): he ignored her at track practice; hid that they were a couple; was surprised she'd stopped seeing her ex; made devaluing remarks; compared her unfavourably to his phantom ex; responded to her self-doubts in ways that made her feel worse; and above all conveyed that he could not take care of her emotional needs. — Ch. 10 (PDF p. 185)
-- **The rebound effect:** severing an attachment bond hurts more than being mistreated. The brain registers the loss of an attachment figure in the same areas that light up for physical pain (a broken leg). Once activated, the system floods you with positive memories of the few good times and erases the multitude of bad ones. Anxious people take a long time to get over a bad attachment, and they don't get to decide how long. — Ch. 10 (PDF pp. 186–188)
-- **Returning to the scene of the crime:** Myron Hofer's rat-pup studies — separation lowered activity, heart rate and growth hormone; warmth, feeding and brushing each fixed one symptom, but only reunion with the mother fixed all of them. Likewise, one person can take away all our discomfort in a second, which is why so many people can't follow through on a breakup. — Ch. 10 (PDF pp. 187–188)
-- **Deactivating can be a good thing:** Marsha's crying stopped in the last year; she stopped believing he'd change and began noticing his faults — the same process avoidants use to keep partners at bay. It's necessary to get someone out of your system; starting it while still together doesn't guarantee you avoid the rebound effect, but it helped her get through the breakup. — Ch. 10 (PDF pp. 188–189)
-- **Marsha's well-planned departure:** a small bag, a call to her sister, a familiar nurturing environment, friends on the phone, comfort food — each relieved part of the distress, and friends and family reminded her hourly why she had to leave. — Ch. 10 (PDF p. 188)
-
-**Nine strategies for surviving a breakup:**
-
-1. **Ask what life is like for you in the inner circle** — royalty or enemy? If the enemy, it's time to go.
-2. **Build a support network ahead of time** — tell friends and family what the relationship is really like; it rekindles neglected friendships and prepares them to help.
-3. **Find a comforting, supportive place to stay for the first few nights** — the temptation to rebound is strongest here.
-4. **Get your attachment needs met in other ways** — support, massage, exercise, comforting healthy food. The calmer your system, the less painful the separation.
-5. **Don't be ashamed if you slip up and go back** — be compassionate with yourself; feeling worse about yourself activates the system and makes you want to return.
-6. **Don't feel guilty if you're having a hard time** — the pain is real. Pamper your body and soul as you would with a broken leg.
-7. **When flooded with positive memories, ask a close friend for a reality check** — your attachment system is distorting your perspective.
-8. **Deactivate: write down all the reasons you wanted to leave** and re-read the list when invasive positive memories appear.
-9. **Know it will pass** — most people recover well and move on.
-— Ch. 10, "Surviving a Breakup" (PDF pp. 189–191)
-
----
-
-## 10. Effective communication (Ch. 11)
-
-- **Lauren & Ethan:** three dates, no physical contact, mixed signals. Instead of theorizing, Lauren asked directly: "I'm looking for more than something platonic. What is it that you have in mind?" She learned he liked her but couldn't explain his "no-touch" policy. She walked away from a dead end (he was unsure of his sexual orientation) and saved herself months of false hope. — Ch. 11 (PDF pp. 194–195)
-- **Tina & Serge:** "Can I have a kiss?" — one direct, flirtatious request resolved his shyness and deepened the relationship. — Ch. 11 (PDF pp. 195–196)
-- **Two goals:** (1) *choose the right partner* — a date's response reveals more in five minutes than months of dating without it; (2) *make sure your needs get met* in a new or long-standing relationship. — Ch. 11 (PDF pp. 196–197)
-- Effective communication turns a supposed weakness into an asset: needing reassurance, stated as a given, reads as self-confident and assertive rather than needy. It also provides a role model for your partner and sets a tone of mutual responsibility. — Ch. 11 (PDF p. 197)
-- **Judging the response** (even when the problem isn't solved): does s/he get to the bottom of your concerns, dodge, belittle you, act defensive, or answer only factually like a court of law? Responsive concern = green light; evasion, defensiveness or making you feel foolish/needy = serious warning sign. — Ch. 11 (PDF pp. 197–198)
-- **Why it's hard for insecure people:** they can't identify what's really bothering them, get overwhelmed, and lash out. Secures don't get as overwhelmed, believe they're worthy of love, and expect a positive response. Collins & Read found secures act as effective-communication coaches (good at getting others to open up), and that men dating anxious partners self-disclosed less and rated their communication lower. — Ch. 11 (PDF pp. 198–199)
-- **If you're anxious:** you anticipate a negative response, see the relationship as fragile, and end up explosive, accusatory or threatening — which pushes the partner away, and then you resort to protest behavior. With protest behavior you never learn whether the partner reacted to your *need* or to your *acting out*. — Ch. 11 (PDF pp. 199–200)
-- Take the leap of faith anyway: the authors say they've never heard anyone regret raising an important issue. **Hillary** pushed Steve to finish laundry later so they could walk; he cancelled entirely and she blamed herself — until she learned he was depressed after a bitter divorce and unavailable. **Jena**, 40, told every first date she wanted children soon; she drove some prospects away and met Nate, who wanted the same thing. — Ch. 11 (PDF pp. 200–201)
-- **If you're avoidant:** you're often unaware that you need space; you assume you're losing attraction, conclude s/he isn't "the one," and repeat the cycle. First acknowledge the need for distance, then communicate it *in advance* — "I need some time alone when things get too mushy, and it's not a problem with you, it's my need in any relationship" (this last part is important). That calms the partner's system and reduces pursuit. **Andres & Monica:** his illness made her push for second opinions and internet research; he finally said the reminders were harming him and the marriage, and she was able to respect his wishes instead of forcing her own coping style on him. — Ch. 11 (PDF pp. 201–203)
-- **Monique & Greg:** Greg dropped hints about the Fourth of July instead of asking, then concluded she didn't want him. One direct question ("I'd like to spend the Fourth together — would you like to come with me and my friends, or should I join you?") got him the answer and set a precedent for openness. If she'd evaded him, he'd have learned something real — a smoking gun — rather than relying on anxious assumptions. — Ch. 11 (PDF pp. 203–204)
-- **When to use it:** "always" — but as a rule of thumb, *anxious*: when you feel protest behavior coming, stop, calm down (sometimes a day or two), identify your real need, then communicate. *Avoidant*: when you feel an irrepressible need to bolt — explain that you need space and propose alternatives that also take care of your partner's needs. — Ch. 11 (PDF pp. 204–205)
-- **Never too late:** Larry attacked Sheila for going out when he was actually upset about a work e-mail and wanted her close; he apologized and explained the real need, and she gave him the support he needed. — Ch. 11 (PDF pp. 205–206)
-
-**The five principles of effective communication:**
-
-1. **Wear your heart on your sleeve** — be genuine and completely honest; be emotionally brave.
-2. **Focus on your needs** — use verbs like *need, feel, want*; your needs should also take your partner's well-being into account ("I need to feel confident in the relationship. When you chat up the waitress, I feel like I'm on thin ice.").
-3. **Be specific** — state precisely what bothers you ("When you don't stay the night…", "When you said you loved me and then took it back…").
-4. **Don't blame** — never make your partner feel selfish, incompetent or inadequate; choose a calm moment.
-5. **Be assertive and nonapologetic** — your relationship needs are valid, period, even if someone with a different style doesn't see them as legitimate.
-— Ch. 11 (PDF pp. 206–207)
-
-- **A new Miranda's law of dating:** instead of the avoidant version ("I'm not ready for commitment" — i.e. "don't say I didn't warn you"), state from the start that falling in love means handing your soul to your partner for safekeeping and that both of you are responsible for keeping it safe. Wearing your heart on your sleeve lets you gauge the response and sets up a secure, mutually dependent bond. — Ch. 11 (PDF pp. 207–208)
-- **Communicating effectively 101:** write a script (not while upset), ignore friends who suggest indirect tactics like making your partner jealous, ask your ADP or a secure friend to help, rehearse, keep it written down. Exercise: (a) what specific actions make you feel uneasy/activated/deactivated? (b) what specific actions would make you feel more secure and loved? (c) which of those are you most comfortable raising? Start there. — Ch. 11 (PDF pp. 208–210)
-- **Ineffective vs effective communication examples:**
-  - *He's busy and you hardly see him:* call every couple of hours → tell him you miss him and are struggling with his new schedule, even though you know it's temporary.
-  - *She doesn't really listen:* get up and leave mid-conversation → say that listening without responding isn't enough, that you value her opinion above anyone's and need to know what she thinks.
-  - *He talks about his ex:* call it pathetic / bring up other guys → tell him those conversations make you feel inadequate and unsure where you stand, and that you need to feel secure to be happy.
-  - *He always calls last minute:* say you're busy so he'll learn → explain that not knowing when you'll see him unsettles you and ask for a ballpark schedule.
-  — Ch. 11, table (PDF p. 211)
-- Even with effective communication, some problems aren't solved immediately. What matters is the response: concern for your well-being, your best interests at heart, willingness to work on things. — Ch. 11 (PDF p. 212)
-
----
-
-## 11. Working things out — five secure principles for conflict (Ch. 12)
-
-- **Fighting isn't the problem.** All couples, including secure ones, fight. What differentiates couples is *how* they disagree and *what* they disagree about. Conflict can deepen a bond. — Ch. 12 (PDF p. 213)
-- **Two kinds of conflict:** *bread-and-butter* (which channel, what temperature, Chinese or Indian — good for you, because they force you to live in relation to someone else and learn to compromise; solitary confinement is the cruellest punishment because we're social creatures) and *intimacy-centered* (the Ch. 8 clashes that spill into every area and usually end with one partner making all the concessions). — Ch. 12 (PDF pp. 213–214)
-
-**The five secure principles:**
-
-1. **Show basic concern for the other person's well-being** — *Frank & Sandy and the Berkshires cottage.* Each took turns accommodating the other's needs; they don't treat conflict as zero-sum because "our happiness is actually dependent on our mate's." Ignoring your partner's needs directly affects your own emotions, satisfaction and even physical health. — Ch. 12 (PDF pp. 215–216)
-2. **Maintain focus on the problem at hand** — *George's messy apartment.* Kelly (anxious) made personal accusations; George saw through her protest behavior to the real fear, invited her in the next day, and defused it. Creasey & Hesson-McInnis found secures are better at understanding the partner's perspective and staying on topic. — Ch. 12 (PDF pp. 216–217)
-3. **Refrain from generalizing the conflict** — *Terry & Alex's shopping ritual* (30 years of fights over the wrong pasta). They still avoid the destructive pitfalls: no disparaging comments, no "I've had it with you," no blowing things out of proportion; the solution is structural (call him at the store, order online, swap chores). — Ch. 12 (PDF pp. 217–218)
-4. **Be willing to engage** — in all three examples the secure partner stays physically and emotionally present. George contains Kelly's attack; Frank and Sandy don't dig in their heels. — Ch. 12 (PDF p. 218)
-5. **Effectively communicate feelings and needs** — *Rebecca & Tom and the sister-in-law visit.* Her activated system made her insist Tom come along and call him selfish; what she actually needed was to feel he was available. Saying so ("I've hardly seen you all week and I don't want to miss out on any more time together") lets him respond with an alternative (a date night for two) instead of stonewalling. — Ch. 12 (PDF pp. 219–220)
-
-- **Attachment biology 101 — preventing conflict:** oxytocin (labour, attachment, trust, cooperation, released during orgasm and cuddling) makes us more agreeable and less conflict-prone. Skipping closeness means missing the oxytocin boost; a Sunday-morning cuddle may immunize a relationship against conflict for days. — Ch. 12 (PDF p. 220)
-- **Why insecure people don't approach conflict head-on:** for the anxious, conflict triggers fears of rejection and unresponsiveness, so they use dramatic protest behavior to be heard — usually ineffective. Avoidants are equally threatened but shut down and use deactivating strategies (finding fault) to feel less close. Creasey, Kershaw & Boston found both anxious and avoidant people use fewer positive conflict tactics, express more aggression, and withdraw and escalate more than secures — likely because both fundamentally doubt their partner's availability and struggle to express needs. — Ch. 12 (PDF p. 221)
-- **Paul & Jackie** (intimacy-centered conflict over meeting his kids) break nearly every secure rule: neither communicates needs; both avoid the real issue; he doesn't tell her about her father's conversation, bottles resentment, then attacks and walks out; she counterattacks, reads his words as rejection, and goes silent. Rule of thumb: **sensitive topics should always be on the table** — assume they're important even if unraised. — Ch. 12 (PDF pp. 221–223)
-- **Truths to hold in the middle of a fight:** a single fight is not a relationship breaker; express your fears rather than letting them dictate your actions; don't assume you're to blame for your partner's bad mood; trust that your partner will be caring and responsive; don't expect them to know what you're thinking; don't assume you understand what they mean — ask. In conflict, assume the best; expecting the worst becomes a self-fulfilling prophecy. — Ch. 12 (PDF p. 224)
-- **Insecure conflict strategies to avoid:** getting sidetracked from the real problem; neglecting to communicate feelings and needs; reverting to personal attacks and destructiveness; tit-for-tat negativity; withdrawing; forgetting to focus on the other's well-being. — Ch. 12 (PDF pp. 224–225)
-- **Workshop answers** (useful models of secure vs insecure tactics):
-  - *Marcus's singles cruise:* insecure — he generalizes, attacks ("lose $3,000?") and calls her needy instead of addressing her real concern about fidelity.
-  - *Daria caves and apologizes:* insecure — backing down creates an unspoken pact that her feelings don't matter. She should communicate her concern; if he keeps belittling her, she should question the long term.
-  - *John on the car ride:* secure — he doesn't retaliate, stays on the problem, validates ("I am very worried about this too"), and explains his exhaustion.
-  - *Steve hangs up:* insecure — he withdraws instead of engaging; he should ask what she meant. *Mia:* insecure — her attempt at communication sounded like an attack; she should say "I'd rather not be with the crowd all the time… how about we make plans for us?"
-  - *Todd checking out women:* insecure — he evades, minimizes and withdraws; secure would acknowledge how it makes her feel, reassure her, and ask her to call him on lapses. *Emma:* secure — straightforward, non-accusatory.
-  - *Shannon forgetting to say hello:* secure — no defensiveness, no tit-for-tat, stays on the issue; a sincere apology can be enough to take the edge off.
-  — Ch. 12, "A Workshop in Conflict Strategies" (PDF pp. 225–233)
-
----
-
-## 12. Myths the book takes apart
-
-| Myth | What the book says | Source |
+| Style | Core stance | Prevalence |
 |---|---|---|
-| "Love conquers all" | Love is not enough; mismatched intimacy needs produce unhappiness even between people who love each other greatly. | Ch. 1 (PDF p. 12); Epilogue (PDF p. 235) |
-| "I'm too needy" | Most people are only as needy as their unmet needs; dependency is biological. | Ch. 2 (PDF pp. 25, 29) |
-| "Happiness must come from within; needing your partner is codependency" | Once attached, partners form one physiological unit; differentiation is not biologically realistic. (Codependency advice remains useful for substance-abuse families.) | Ch. 2 (PDF pp. 28–31) |
-| "Everyone has the same capacity for intimacy" | People differ profoundly in intimacy capacity; when closeness meets a need for distance, unhappiness follows. | Epilogue (PDF p. 235) |
-| "Marriage is the be-all and end-all" | Marriage doesn't transform capacity for closeness; mismatched styles stay mismatched inside it. | Epilogue (PDF pp. 235–236) |
-| "You're responsible for your own emotional needs" | In a true partnership both partners treat the other's emotional well-being as their responsibility; "Mirandizing" disclaimers don't absolve anyone. | Epilogue (PDF p. 236) |
-| "Play hard to get / act mysterious / don't be too available" | This makes you more attractive — specifically to avoidants — and sets the closeness dial by default to the other person. | Ch. 5 (PDF pp. 95–96) |
-| "The spark is missing, so s/he isn't the one" | Calm is what a secure partner feels like; an activated attachment system is not passion. | Ch. 5 (PDF pp. 91, 93–95) |
-| "There's a perfect 'one' out there" | Waiting for "the one" is a deactivating strategy; soul mates are made by choosing someone and letting them close. | Ch. 6 (PDF pp. 118–119, 122) |
-| "Good couples rarely fight" | All couples fight; what matters is how and about what. | Ch. 12 (PDF p. 213) |
-| "Only masochistic people tolerate bad treatment" | Even emotionally healthy, securely raised people get trapped; an activated attachment system overrides rational judgment. | Ch. 10 (PDF pp. 176, 186–188) |
-| "Avoidants are just independent free spirits" | Their calm is effortful suppression; when distracted or under stress, their attachment feelings surface. | Ch. 6 (PDF pp. 108–109); Ch. 3 (PDF pp. 48–49) |
+| **Secure** | Comfortable with intimacy; warm and loving | just over 50% |
+| **Anxious** | Craves intimacy; preoccupied; fears the partner won't love them back | ~20% |
+| **Avoidant** | Equates intimacy with loss of independence; minimises closeness | ~25% |
+| *Disorganized* | A rarer fourth category | 3–5% |
+
+`Introduction · "The Secure, the Anxious, and the Avoidant" · PDF p. 15`
+
+These are not personality types. They are **positions on two axes**: your comfort with intimacy
+(avoidance), and your anxiety about your partner's love and attentiveness.
+`Ch. 3 · "The Two Attachment Dimensions" · PDF p. 46`
+
+Three claims hold the book together:
+
+1. **The need for a partner is biological, not a preference.** Once attached, two people form
+   "one physiological unit" — your partner regulates your blood pressure, heart rate, breathing
+   and hormones. "Dependency is a fact; it is not a choice or a preference."
+   `Ch. 2 · "The Biological Truth" · PDF p. 29`
+2. **This is not a weakness — it is the mechanism of independence.** "The more effectively
+   dependent people are on one another, the more independent and daring they become."
+   `Ch. 2 · "The 'Dependency Paradox'" · PDF p. 25`
+3. **Styles are stable but plastic.** They persist, but they change — and a relationship with a
+   secure partner is the main thing that changes them.
+   `Ch. 9 · PDF p. 148`; `Ch. 7 · PDF p. 130`
+
+> [!note] The dependency paradox, in one sentence
+> "If you want to take the road to independence and happiness, first find the right person to
+> depend on and travel down it with them. Once you understand this, you've grasped the essence
+> of attachment theory." `Ch. 2 · PDF p. 31`
+
+The book's practical method is called **Applied Adult Attachment** — a translation of the
+research into interventions usable at every stage of romantic life: dating, early relationships,
+long-term bonds, breakups, and grief. `Introduction · "From Theory to Practice" · PDF p. 21`
 
 ---
 
-## 13. Research cited (who found what)
+## 2. If You Remember Only Ten Things
 
-- **Bowlby / Ainsworth** — attachment system, secure base, strange situation test; institutional and wartime infants failing to thrive without an attachment figure. Ch. 1 (PDF pp. 18–19); Ch. 2 (PDF pp. 26–27, 32–33)
-- **Hazan & Shaver** — the "love quiz"; adult attachment styles mirror infant distribution. Ch. 2 (PDF pp. 27–28)
-- **Brennan, Clark & Shaver (1998)** — ECR questionnaire and the two dimensions (anxiety, avoidance); adapted from **Fraley, Waller & Brennan (2000)** ECR-R. Ch. 3 (PDF pp. 39, 44)
-- **Coan, Davidson & Schaefer** — fMRI; spouse's hand-holding nearly eliminated stress response. Ch. 2 (PDF pp. 29–30)
-- **Baker** — marital satisfaction and blood pressure. Ch. 2 (PDF pp. 34–35)
-- **Feeney** — partner support raises self-esteem, mood and goal confidence; intrusiveness makes people downgrade goals. Ch. 2 (PDF pp. 33–34)
-- **Feeney & Thrush (2010)** — the three secure-base behaviors. Ch. 7 (PDF pp. 130–131)
-- **Fraley & Niedenthal** — "morph movie"; anxious vigilance and premature conclusions. Ch. 5 (PDF pp. 79–80)
-- **Gillath, Bunge, Wendelken, Shaver & Mikulincer** — fMRI; anxious brains react more to loss and under-recruit regulation areas. Ch. 5 (PDF pp. 87–88)
-- **Pietromonaco & Carnelley; Simpson** — avoidants prefer anxious partners; anxious women more likely to date avoidant men. Ch. 5 (PDF p. 89)
-- **Six accessibility studies** — avoidants suppress attachment themes until distracted. Ch. 6 (PDF pp. 108–109)
-- **Mikulincer, Florian & Hirschberger** — diary study; avoidants rate partners less positively even on supportive days. Ch. 6 (PDF p. 115)
-- **Simpson & Rholes** — empathic accuracy; avoidants worse than anxious at reading partners. Ch. 6 (PDF pp. 116–117)
-- **Atkinson et al. (2000)** — meta-analysis; weak but significant link between maternal sensitivity and child security. Ch. 7 (PDF p. 129)
-- **Twin studies** — genetic contribution to attachment style. Ch. 7 (PDF p. 129)
-- **Keelan, Dion & Dion** — secures maintain satisfaction/commitment/trust over four months; secures buffer insecure partners. Ch. 7 (PDF pp. 123–124)
-- **Simpson, Rholes, Campbell & Wilson** — anxious women move toward security with available, supportive spouses. Ch. 7 (PDF pp. 134–135)
-- **Mikulincer & Shaver, *Attachment in Adulthood*** — secures forgive more readily. Ch. 7 (PDF p. 136)
-- **Shaver & Schachner; Brassard, Lussier & Shaver** — avoidants and sexual behaviour/infidelity; less sex, especially with anxious partners. Ch. 10 (PDF p. 182)
-- **Hofer** — rat pups: each maternal substitute fixes one symptom; only reunion fixes all. Ch. 10 (PDF pp. 187–188)
-- **Breakup pain studies** — breakup activates the same brain areas as physical pain. Ch. 10 (PDF p. 186)
-- **Collins & Read** — secures as communication coaches; men dating anxious partners disclose less. Ch. 11 (PDF p. 199)
-- **Creasey & Hesson-McInnis** — secures understand the partner's perspective and stay focused in conflict. Ch. 12 (PDF pp. 216–217)
-- **Creasey, Kershaw & Boston** — anxious and avoidant people use fewer positive conflict tactics. Ch. 12 (PDF p. 221)
-- **Sue Johnson (EFT)** — creating security and recognizing emotional dependence improves the bond. Ch. 9 (PDF p. 170)
-- **Suzanne Phillips** — pets as a secure presence/role model. Ch. 9 (PDF pp. 149–150)
-- **Epilogue statistic** — 73% of 300+ university students said they'd sacrifice most of their life goals for a romantic relationship. Epilogue (PDF p. 234)
+1. **Attachment style is the single best predictor of relationship happiness.** Secures report the
+   highest satisfaction; a four-month study found secures *maintained* satisfaction, commitment
+   and trust while insecure subjects *declined* on all three.
+   `Ch. 7 · "The Secure Buffering Effect" · PDF p. 124`
+2. **Dependency is biology, not neediness.** In an fMRI study, women awaiting a mild electric
+   shock showed a lit hypothalamus alone, reduced activity holding a stranger's hand, and
+   "barely detectable" stress holding their husband's hand.
+   `Ch. 2 · "The Biological Truth" · PDF p. 30`
+3. **A secure base is what makes risk possible.** A child explores a strange room confidently
+   only while the mother is present; adults work, create and take risks the same way.
+   `Ch. 2 · "The Strange Situation Test" · PDF p. 32–33`
+4. **Anxious people activate; avoidant people deactivate.** Both are the attachment system doing
+   its job — one seeks closeness to restore safety, the other suppresses the need entirely.
+   `Ch. 5 · PDF p. 80–81`; `Ch. 6 · PDF p. 112–113`
+5. **Do not mistake an activated attachment system for passion.** The highs and lows of dating
+   someone unavailable feel like love. They are not.
+   `Ch. 5 · "The Emotional Roller Coaster" · PDF p. 90`
+6. **One secure partner is enough to buffer a couple.** "Mixed" couples with one secure partner
+   functioned no worse than fully secure couples. Being with someone secure makes you more
+   secure. `Ch. 7 · PDF p. 124`
+7. **Your style can change.** 70–75% of adults stay in the same category; 25–30% change —
+   mostly through powerful adult romantic relationships.
+   `Ch. 7 · "Where Does This 'Talent' Come From?" · PDF p. 130`
+8. **Effective communication is the fastest diagnostic tool.** A partner's response reveals more
+   in five minutes than months of dating without it.
+   `Ch. 11 · "Why Use Effective Communication?" · PDF p. 196`
+9. **Conflict is not the problem; how you disagree is.** All couples fight, including secure ones.
+   What separates happy couples is *how* they fight and *what about*.
+   `Ch. 12 · "Can Fighting Make Us Happier?" · PDF p. 213`
+10. **Your partner's well-being is your responsibility, and vice versa.** This is the book's
+    ethical core, and the authors name it as the misconception they most want to overturn.
+    `Epilogue · PDF p. 236`
 
 ---
 
-## 14. Quick-reference toolkits
+## 3. How the Book Is Built
 
-**If you're anxious, remember:**
-- Wait a little longer before reacting — your vigilance is accurate only when you gather more information. (Ch. 5, PDF p. 80)
-- An activated attachment system is not love. (Ch. 5, PDF p. 91)
-- Your needs are legitimate; say them out loud, early. (Ch. 5, PDF p. 97; Ch. 11, PDF p. 207)
-- Screen for smoking guns; don't give avoidants the benefit of the doubt. (Ch. 5, PDF pp. 97–98)
-- Date more people to desensitize the system and keep your objectivity. (Ch. 5, PDF pp. 100–103)
-- Give calm, consistent people a chance — boredom is not a verdict. (Ch. 5, PDF p. 103)
-- When you feel protest behavior coming, stop, calm down, then communicate. (Ch. 11, PDF pp. 204–205)
+```
+INTRODUCTION — The New Science of Adult Attachment              PDF  10
+  Is Love Enough? · From the Therapeutic Nursery to a Practical
+  Science of Adult Love · The Secure, the Anxious, and the Avoidant
+  · Evolutionary Ties · Protest Behavior in the Digital Age
+  · Specific Attachment-Based Interventions · Putting Insights
+  into Action · Going Forward
 
-**If you're avoidant, remember:**
-- Name the deactivating strategy before you act on it. (Ch. 6, PDF pp. 120–121)
-- The sudden "chilling effect" is a strategy, not a verdict on your partner. (Ch. 6, PDF p. 119)
-- Self-reliance is not independence; mutual support is what frees you. (Ch. 6, PDF pp. 113–114, 121)
-- Tell your partner *in advance* that you need space — and that it isn't about them. (Ch. 11, PDF p. 202)
-- Keep a daily gratitude list; notice the positive. (Ch. 6, PDF pp. 121–122)
-- Drop the phantom ex and "the one"; use distraction to let your guard down. (Ch. 6, PDF p. 122)
+Ch. 1  Decoding Relationship Behavior                            PDF  11
+Ch. 2  Dependency Is Not a Bad Word                              PDF  24
 
-**If you're secure, remember:**
-- One secure partner changes the whole relationship — that's your gift. (Ch. 7, PDF p. 124)
-- You can get along with anyone; that doesn't mean you should. (Ch. 7, PDF p. 137)
-- Watch for anxious or avoidant traits appearing in you — a warning sign. (Ch. 7, PDF p. 136)
-- Your instincts (spot smoking guns, communicate from day one, never take blame for a date's behaviour) are exactly the principles the book teaches. (Ch. 7, PDF pp. 133–134)
+PART ONE — Your Relationship Toolkit—Deciphering Attachment Styles  PDF 38
+  Ch. 3  Step One: What Is My Attachment Style?                  PDF  39
+  Ch. 4  Step Two: Cracking the Code—What Is My Partner's Style? PDF  50
 
-**The five golden rules for reading anyone (Ch. 4, PDF pp. 64–67):** does s/he seek closeness? how preoccupied and rejection-sensitive are they? look for patterns, not symptoms; watch the reaction to effective communication; listen for what is *not* said or done.
+PART TWO — The Three Attachment Styles in Everyday Life          PDF  77
+  Ch. 5  Living with a Sixth Sense for Danger (Anxious)          PDF  78
+  Ch. 6  Keeping Love at Arm's Length (Avoidant)                 PDF 105
+  Ch. 7  Getting Comfortably Close (Secure)                      PDF 123
 
-**The secure principles, all in one place (Ch. 9, PDF p. 158; Ch. 12, PDF p. 215):** be available · don't interfere · encourage · communicate effectively · don't play games · treat your partner's well-being as your responsibility · wear your heart on your sleeve · stay focused on the problem · don't generalize · douse the flame before it becomes a forest fire.
+PART THREE — When Attachment Styles Clash                        PDF 138
+  Ch. 8  The Anxious-Avoidant Trap                               PDF 139
+  Ch. 9  Escaping the Anxious-Avoidant Trap                      PDF 148
+  Ch. 10 When Abnormal Becomes the Norm: Breaking Up             PDF 175
 
-**The book's closing four facts (Epilogue, PDF p. 237):** your attachment needs are legitimate; don't feel bad for depending on the person closest to you; a relationship should make you more self-confident and give you peace of mind — if it doesn't, that's a wake-up call; remain true to your authentic self, because playing games only distances you from happiness.
+PART FOUR — The Secure Way—Sharpening Your Relationship Skills   PDF 192
+  Ch. 11 Effective Communication: Getting the Message Across     PDF 193
+  Ch. 12 Working Things Out: Five Secure Principles for Conflict PDF 213
 
-**And the single most important message:** "relationships should not be left to chance." — Epilogue (PDF p. 234)
+Epilogue                                                         PDF 234
+Acknowledgments                                                  PDF 238
+Bibliography                                                     PDF 242
+Index                                                            PDF 247
+About the Author                                                 PDF 266
+```
+
+**How to read the four parts:** One is the diagnostic toolkit (find your style, find theirs).
+Two is the portrait gallery (what each style does and why). Three is the pathology — what
+happens when anxious meets avoidant, and how to escape or leave. Four is the skill set.
+
+---
+
+## 4. Part One — Your Relationship Toolkit
+
+### 4.1 Step One: What is my style? `Ch. 3 · PDF pp. 39–49`
+
+The questionnaire is a modified **Experience in Close Relationship (ECR)** inventory, first
+published in 1998 by Brennan, Clark and Shaver. `PDF p. 39`
+
+**The three style descriptions** (`"Which Attachment Style Am I?" · PDF p. 45`):
+
+| Style | The portrait |
+|---|---|
+| **Anxious** | You love to be very close and have a great capacity for intimacy — but fear your partner doesn't want to be as close as you do. Relationships consume a large part of your emotional energy. You are very sensitive to small fluctuations in your partner's moods, and although your senses are often accurate, you take their behaviour too personally. You experience a lot of negative emotion and get easily upset, then act out and say things you regret. **Given a lot of security and reassurance, you shed much of your preoccupation and feel contented.** |
+| **Secure** | Being warm and loving comes naturally. You enjoy intimacy without becoming overly worried. You take romance in stride, don't get easily upset, communicate your needs effectively, and read your partner's emotional cues well. You share successes and problems, and are there in times of need. |
+| **Avoidant** | Independence and self-sufficiency are very important; you often prefer autonomy to intimacy. Even though you do want closeness, you feel uncomfortable with too much of it and keep your partner at arm's length. You don't spend much time worrying about rejection. You tend not to open up, and partners complain you are emotionally distant. You are on high alert for any sign of control or impingement. |
+
+**The two dimensions** (`"The Two Attachment Dimensions" · PDF pp. 46–47`):
+
+| | Low relationship anxiety | High relationship anxiety |
+|---|---|---|
+| **Low intimacy avoidance** | **Secure** | **Anxious** |
+| **High intimacy avoidance** | **Avoidant** | *Disorganized (anxious + avoidant)* |
+
+### 4.2 Step Two: What is my partner's style? `Ch. 4 · PDF pp. 50–76`
+
+A three-group questionnaire scored 1 (very untrue) to 3 (very true): Group A, Group B, Group C.
+`PDF pp. 52–62`
+
+> [!tip] The Five Golden Rules — the most portable thing in Part One
+> `Ch. 4 · "The Golden Rules for Deciphering Attachment Styles" · PDF pp. 64–67`
+>
+> 1. **Determine whether s/he seeks intimacy and closeness.** "This is the number-one question
+>    to ask yourself about your partner. All other attachment traits and behaviors stem from this
+>    one overriding issue." If no → avoidant. If yes → secure or anxious.
+> 2. **Assess how preoccupied s/he is with the relationship and how sensitive s/he is to
+>    rejection.** Easily hurt? Worried about the future? Sensitive to signs of distancing?
+>    → anxious.
+> 3. **Don't rely on one "symptom," look for various signs.** One behaviour proves nothing; it
+>    is the *combination* that forms a coherent pattern.
+> 4. **Assess his/her reaction to effective communication.** The response, in real time, is more
+>    telling than anything they would reveal on their own.
+> 5. **Listen and look for what he or she is not saying or doing.** "What goes unsaid or undone
+>    can be just as informative."
+
+**Rule 1 worked through** (`PDF p. 65`) — the example is worth keeping: a woman with children
+who won't introduce you to them may be protecting the kids, or keeping you at a distance. Ask:
+*Does it still make sense after two years? Does she introduce you to other family and close
+friends? Has she explained the situation and let you express your feelings about it?* If no → it
+is about keeping you at bay.
+
+**Rule 4: how each style responds to effective communication** (`PDF pp. 66–67`):
+
+| Style | Response |
+|---|---|
+| **Secure** | Understands, and does what's best to accommodate your needs |
+| **Anxious** | Welcomes the greater intimacy; you become a useful role model; starts to become more direct and open |
+| **Avoidant** | Uncomfortable; responds with deflection — *"You're too sensitive/demanding/needy." "I don't want to talk about it." "Stop analyzing everything!" "What do you want from me? I didn't do anything wrong." "Geez, I said I was sorry."* — or addresses your need once, then disregards it again |
+
+---
+
+## 5. Part Two — The Three Attachment Styles in Everyday Life
+
+### 5.1 The Anxious Attachment Style `Ch. 5 · PDF pp. 78–104`
+
+> [!warning] The book's most important single sentence for anxious readers
+> "You start to equate the anxiety, the preoccupation, the obsession, and those ever-so-short
+> bursts of joy with love. What you're really doing is **equating an activated attachment system
+> with passion**." `Ch. 5 · "The Emotional Roller Coaster" · PDF p. 90`
+
+**A supersensitive attachment system** (`PDF p. 79`) — anxious people sense threat earlier than
+anyone else. The Fraley / Niedenthal "morph movie" study (a face gradually morphing from angry
+to neutral) found anxious participants detected both the offset and onset of emotion earlier than
+others. **But** — and this is the crucial caveat — they also jump to conclusions, and only
+outperformed others when the experiment forced them to wait and gather more information.
+
+> "If you just wait a little longer before reacting and jumping to conclusions, you will have an
+> uncanny ability to decipher the world around you and use it to your advantage. But shoot from
+> the hip, and you're all over the place making misjudgments and hurting yourself."
+> `Ch. 5 · PDF p. 80`
+
+**Activating strategies** — thoughts and feelings that compel you to seek closeness
+(`PDF p. 81`):
+
+- Thinking about your mate; difficulty concentrating on other things
+- Remembering only their good qualities
+- Putting them on a pedestal — underestimating your talents, overestimating theirs
+- An anxious feeling that goes away only when you are in contact with them
+- Believing this is your only chance for love — *"I'm only compatible with very few people"*,
+  *"It takes years to meet someone new; I'll end up alone"*
+- Believing you must not let go even though you're unhappy — *"If she leaves me, she'll turn into
+  a great partner — for someone else." "He can change." "All couples have problems."*
+
+**Protest behavior** — the behavioural output (`PDF pp. 86–87`):
+
+| Category | Behaviours |
+|---|---|
+| Excessive attempts to reestablish contact | Calling/texting/e-mailing many times; waiting for a call; loitering by your partner's workplace |
+| Withdrawing | Sitting silently "engrossed" in the paper; turning your back; not speaking; talking to others and ignoring them |
+| Keeping score | Timing how long they took to call back and waiting as long; waiting for them to make the first make-up move |
+| Acting hostile | Rolling your eyes; looking away; leaving the room mid-conversation |
+| Threatening to leave | *"I don't think I can do this anymore"* — while hoping they stop you |
+| Manipulations | Acting busy or unapproachable; ignoring calls; claiming plans you don't have |
+| Making them jealous | Lunch with an ex; going to a singles bar; telling them someone hit on you |
+
+> "Protest behavior is any action that tries to reestablish contact with your partner and get
+> their attention." `PDF p. 87`
+
+**The fMRI finding** (`PDF p. 88`): anxious women's emotion-related brain areas lit up more when
+thinking about conflict, breakup, or a partner's death — *and* regions used to down-regulate
+negative emotion (orbitofrontal cortex) were **less** activated. Anxious people don't just feel
+more; they find it harder to turn it off.
+
+**Why anxious people keep dating avoidants** (`PDF pp. 89–93`):
+
+- **Gravitational pull.** Pietromonaco & Carnelley found avoidants *prefer* anxiously attached
+  people. Simpson found anxious women more likely to date avoidant men. Each style reaffirms
+  the other's beliefs about themselves: the avoidant's "I am strong and independent" and "others
+  want too much closeness" are confirmed; the anxious's "I want more intimacy than my partner
+  can give" and "I will ultimately be let down" are confirmed. **Each is drawn to reenact a
+  familiar script.** `PDF p. 90`
+- **The emotional roller coaster.** Mixed signals activate the system; a romantic gesture then
+  elates you; the ambiguity returns. Activation gets mistaken for passion. `PDF p. 90`
+- **The law of large numbers.** Three facts: avoidants end relationships more often and re-enter
+  the pool quickly; secures settle down and rarely reappear; avoidants don't date each other
+  (one study of dating couples found *zero* avoidant–avoidant pairs). Therefore the people an
+  anxious person meets are disproportionately avoidant. `PDF pp. 92–93`
+
+> [!warning] Why common dating advice backfires for anxious people
+> "Don't make yourself too available, say you're busy even when you're not, don't call him — wait
+> for him to call you, don't appear to care too much, act mysterious."
+>
+> The authors grant this works — **but it makes you more attractive to a very particular kind of
+> partner: an avoidant one.** What it advocates is that you ignore your needs and let the other
+> person set the amount of closeness. And it can't be sustained: the avoidant will detect the
+> act, and when you finally show your real needs, they disengage. "Either way, you lose, because
+> you are attracting the wrong kind of partner for you."
+> `Ch. 5 · "What Happens When You Follow Common Dating Advice?" · PDF p. 96`
+
+**The coaching session — four steps** (`PDF pp. 97–100`):
+
+1. **Acknowledge and accept your true relationship needs.** They aren't good or bad; they are
+   simply your needs. Don't let people make you feel guilty for acting "needy." Then flip the
+   question: instead of *how can I change myself to please my partner*, ask ***can this person
+   provide what I need in order to be happy?***
+2. **Recognize and rule out avoidant prospects early.**
+3. **Be your authentic self and use effective communication.** Expressing needs achieves two
+   things: authenticity (itself attractive), and early detection of whether the partner can meet
+   them. `PDF p. 99`
+4. **The abundance philosophy.** "There are many unique and wonderful individuals out there."
+   Go out with a lot of people — "a simple law of probability." `PDF p. 100`
+
+**Smoking guns that indicate you're dating someone avoidant** (`PDF p. 98`):
+
+- Sends mixed messages about feelings or commitment
+- Longs for an ideal relationship — but hints it won't be with you
+- Desperately wants "the one" — but always finds a fault that makes commitment impossible
+- Disregards your emotional well-being — and when confronted, continues to
+- Suggests you are "too needy," "sensitive," or "overreacting"
+- Ignores things you say that inconvenience them; doesn't respond or changes the topic
+- Addresses concerns "as in a court of law" — responds to facts, ignores feelings
+- Your messages don't get across despite your best efforts
+
+> "It is not specific behaviors that threaten to become smoking guns but rather an **emotional
+> stance** — an ambiguity about the relationship that goes hand in hand with a strong message
+> that your emotional needs are not so important." `PDF p. 98`
+
+### 5.2 The Avoidant Attachment Style `Ch. 6 · PDF pp. 105–122`
+
+**The evolutionary logic** (`PDF p. 107`): in hostile environments where many perished from
+hunger, disease or disaster, those able to detach and be self-sufficient competed better for
+limited resources. But "the survival advantage for the human race does not necessarily translate
+into an advantage for the avoidant individual" — avoidants are **less happy and satisfied** in
+relationships.
+
+**Deactivating strategies** — the everyday toolkit for keeping a partner at arm's length
+(`PDF pp. 112–113`):
+
+- Saying "I'm not ready to commit" — while staying together, sometimes for years
+- Focusing on small imperfections in your partner — how they talk, dress, eat — and letting it
+  kill romantic feeling
+- Pining after an ex (the "phantom ex")
+- Flirting with others
+- Not saying "I love you" while implying you have feelings
+- Pulling away when things are going well — not calling for days after an intimate date
+- Forming relationships with an impossible future, such as with someone married
+- "Checking out mentally" when your partner talks
+- Keeping secrets and leaving things foggy
+- Avoiding physical closeness — separate beds, no sex, walking several strides ahead
+
+> "The more you use these tools, the more alone you'll feel and the less happy you'll be."
+> `PDF p. 112`
+
+**Three thought patterns that leave you out in the cold:**
+
+| Pattern | What it does | Source |
+|---|---|---|
+| **Mistaking self-reliance for independence** | Studies show belief in self-reliance is closely linked to low comfort with intimacy. Avoidants scored lowest on every measure of closeness — less self-disclosure, less comfort with intimacy, less help-seeking. "Many avoidants confuse self-reliance with independence." | `PDF p. 114` |
+| **Seeing the worm instead of the apple** | Mikulincer, Florian & Hirschberger's diary study found avoidants rated their partner less positively than non-avoidants **even on days the partner's behaviour was demonstrably supportive, warm and caring**. They ignore or diminish evidence that contradicts their dismissive stance. | `PDF p. 115` |
+| **Reading the signs badly** | Simpson & Rholes found avoidants **less accurate** than anxious people at perceiving their partner's thoughts and feelings — commonly reading a partner as indifferent when they were in fact upset. Partners of avoidants complain of insufficient emotional support. | `PDF pp. 116–117` |
+
+**The phantom ex** (`PDF pp. 118–119`): once time and distance have removed the intimacy
+threat, the suppressed feelings return. You put the ex on a pedestal, can't remember why you
+ended it, and the fixation then functions as a deactivating strategy against *new* partners.
+
+**The power of "the one"** (`PDF p. 119`): the surge of negativity you feel when someone gets
+close — the weird way they eat, the nose-blowing that suddenly infuriates you — "could in fact
+be a deactivating strategy, unconsciously triggered to turn off your attachment needs."
+
+> [!note] Can avoidants change?
+> "Being avoidant isn't really about living a self-sufficient life; it's about a life of struggle
+> involving the constant suppression of a powerful attachment system." Change is possible but
+> unlikely until they look inward — avoidants "overwhelmingly assume that the reason they're
+> unable to find happiness has little to do with themselves and a lot to do with external
+> circumstances." `Ch. 6 · "Can Avoidants Change?" · PDF p. 120`
+
+**Eight things to start doing today to stop pushing love away** (`PDF pp. 120–122`):
+
+1. **Learn to identify deactivating strategies. Don't act on your impulse.** When the gut feeling
+   says *s/he isn't right for you*, stop and ask whether it's a deactivating strategy.
+2. **De-emphasize self-reliance; focus on mutual support.** When your partner has a secure base
+   and doesn't have to work to get close, and you don't feel the need to distance, you both
+   become more independent — and your partner becomes less needy.
+3. **Find a secure partner.** An anxious partner will exacerbate your avoidance.
+4. **Be aware of your tendency to misinterpret behaviours.** Look for a more plausible
+   perspective; trust that they have your best interests at heart.
+5. **Make a relationship gratitude list.** Daily, list one way your partner contributed to your
+   well-being, however minor.
+6. **Nix the phantom ex.** Remember how critical you were of that relationship.
+7. **Forget about "the one."** "Make them into your soul mate by choosing them out of the crowd."
+8. **Adopt the distraction strategy.** It's easier to get close when there's a shared activity —
+   hiking, sailing, cooking — that lets your guard down.
+
+### 5.3 The Secure Attachment Style `Ch. 7 · PDF pp. 123–137`
+
+> "Writing about people with a secure attachment style seems like a boring task. After all, what is
+> there to say?" `PDF p. 123`
+
+**The secure buffering effect** (`PDF p. 124`) — the most important finding in Part Two. Keelan,
+Dion & Dion followed 100+ dating students over four months: secures maintained high satisfaction,
+commitment and trust; insecure subjects declined on all three. Separately, observers rated couples'
+functioning: secure–secure couples did better than insecure–insecure couples, **but there was no
+observed difference between secure couples and mixed couples with only one secure partner.**
+
+> "If you're with someone secure, they nurture you into a more secure stance." `PDF p. 124`
+
+**When threat goes undetected** (`PDF p. 126`) — studies of unconscious access found secures have
+*more* unconscious access to themes of love, hugs and closeness and *less* to danger, loss and
+separation. Unlike avoidants, who don't react at first but do react when distracted, secures keep
+overlooking threat cues even when caught off guard. "They don't have to make an effort to repress
+these ideas; they simply aren't worried about these issues — either consciously or subconsciously."
+And when asked to think about loss, they could — then their skin conductance dropped back to
+normal as soon as they stopped. `PDF p. 127`
+
+**Secure traits** (`PDF pp. 127–128`):
+
+| Trait | What it means in practice |
+|---|---|
+| Great conflict busters | No need to act defensively, injure or punish, so escalation doesn't happen |
+| Mentally flexible | Not threatened by criticism; willing to reconsider and revise |
+| Effective communicators | Expect others to be understanding, so expressing feelings comes naturally |
+| Not game players | Want closeness and believe others want the same |
+| Comfortable with closeness, unconcerned about boundaries | Not afraid of being "enmeshed" |
+| Quick to forgive | Assume the partner's intentions are good |
+| Sex and emotional intimacy as one | No need to create distance by splitting the two |
+| Treat partners like royalty | Once you're in the inner circle |
+| Secure in their power to improve the relationship | — |
+| Confident in positive beliefs about themselves and others | Makes the expectation of responsiveness logical |
+| Responsible for their partner's well-being | Expect responsiveness, so give it |
+
+**Where does the "talent" come from?** (`PDF pp. 128–130`)
+
+- Bowlby believed it came from sensitive, responsive parents. Atkinson's 2000 meta-analysis of
+  **41 studies and 2,000+ parent–child pairs** found a link — **weak but significant**.
+- Genes matter: identical twins (100% shared genes) are much more likely to share an attachment
+  style than fraternal twins (50%).
+- Infant-to-adult continuity is unclear: three studies found no correlation, two found a
+  significant one.
+- **Conclusion:** "The equation of a caring and sensitive parent producing a secure-for-life child
+  is too one-dimensional." Roughly **70–75% of adults stay in the same category; 25–30% change.**
+  The change is attributed to adult romantic relationships powerful enough to revise basic beliefs
+  about connectedness — in both directions. `PDF p. 130`
+
+**Creating a secure base — three behaviours** (Feeney & Thrush, 2010; `PDF pp. 130–131`):
+
+- **Be available** — respond sensitively to distress, allow dependence when needed, check in,
+  provide comfort
+- **Don't interfere** — support from behind the scenes; leave them the initiative and the feeling
+  of power; don't micromanage or undermine confidence
+- **Encourage** — accept their learning and growth goals; boost self-esteem
+
+**"It's not me, it's you"** (`PDF pp. 132–133`) — Tanya, 28, secure: *"There were only two men in
+my life that waited two days to call, and I screened them both out immediately."* The crucial
+mechanism: **she assumes that if a partner treats her disrespectfully, it indicates his inability
+to be responsive — not her own worth.** This is exactly inverted from the anxious pattern of
+second-guessing yourself and giving the wrong people a fourth chance.
+
+**Are secures immune?** No. `PDF pp. 134–137` They date all three styles, and their security
+gradually makes an anxious partner more secure. Ainsworth observed secure mothers weren't
+necessarily more attentive — they had a "sixth sense" for *when* the child wanted to be held, and
+acted before distress escalated. The same appears in adult couples. Secures are also more likely to
+forgive (Mikulincer & Shaver). **The bad news:** when secures do enter a negative relationship
+they may not know when to quit, "especially if it's a long-term, committed relationship in which
+they feel responsible for their partner's happiness."
+
+**Warning signs a secure has drifted** (`PDF p. 136`): feeling agitated, worried or jealous
+(anxious traits); thinking twice before expressing feelings, becoming less trusting, playing games
+(avoidant traits). Loss, illness or divorce can cause the shift.
+
+> "Just because you can get along with anyone doesn't mean you have to." `PDF p. 137`
+
+---
+
+## 6. Part Three — When Attachment Styles Clash
+
+### 6.1 The Anxious-Avoidant Trap `Ch. 8 · PDF pp. 139–147`
+
+Three disputes that are not about what they appear to be about:
+
+| The fight | The real issue |
+|---|---|
+| **The washing machine** — Mark wants one, Janet doesn't; eight years together | Janet does laundry at her sister's and spends the whole day there. She is avoidant and always finding reasons to be apart. For Mark, anxious, the washing machine is a wish to be close. `PDF p. 139` |
+| **The Vermont B&B** — Paul wants two single beds for the view; Susan wants one queen | Paul hates to cuddle before sleep; Susan feels rejected. With two beds he will rush to his own the moment sex is over. Her insistence is a need for closeness going unmet. `PDF p. 140` |
+| **Facebook and "abandonment"** | — `PDF p. 141` |
+
+**The mechanism** (`PDF p. 142`): anxious people cope with threat by **activating** — trying to
+get closer. Avoidants cope by **deactivating** — creating distance. The closer the anxious tries to
+get, the more distant the avoidant acts, and each one's response reinforces the other's. Both stay
+in the relationship "danger zone."
+
+**Six telltale signs of the trap** (`PDF pp. 144–145`):
+
+1. **The roller-coaster effect** — closeness produces a "high," which the avoidant reads as a
+   threat and answers with withdrawal, which renews the anxious's dissatisfaction
+2. **The emotional counterbalancing act** — avoidants feel independent and powerful only to the
+   extent their partner feels needy and incapable. *This is why avoidants hardly ever date each
+   other: they can't feel strong in relation to someone who shares the sentiment.*
+3. **Stable instability** — the relationship lasts, but chronic dissatisfaction persists
+4. **"Are we really fighting about this?"** — the fights are never about the minor issue; they are
+   about the amount of intimacy
+5. **Life in the inner circle as the enemy** — you are treated worse once you become closest
+6. **Experiencing the trap** — the eerie sense it isn't right, but feeling too connected to leave
+
+**Why intimacy differences are so hard to reconcile** (`PDF pp. 145–147`):
+
+- **They spill into every area of life.** Not just hand-holding — how you sleep, how you raise
+  children. Every new development (marriage, kids, moving, money, illness) re-manifests the gap.
+- **Conflict is left unresolved because the resolution itself creates too much intimacy.** Anxious
+  and secure people resolve disagreements *to get closer*; the avoidant wants to avoid exactly
+  that, so they grow more hostile as arguments progress.
+- **With every clash, the anxious person loses more ground.** Anxious partners get overwhelmed,
+  act out, threaten to leave — then calm down, flood with positive memories, feel regret, and
+  reach out to reconcile. Avoidants do the reverse: they switch off attachment memories and
+  remember the worst. So the anxious person ends up pleading just to return to an
+  already-unsatisfactory status quo.
+
+### 6.2 Escaping the Trap `Ch. 9 · PDF pp. 148–174`
+
+> "Perhaps one of the most intriguing findings in adult attachment research is that attachment
+> styles are **stable but plastic**." `PDF p. 148`
+
+**Security priming** — recalling security-enhancing experiences helps people adopt secure ways.
+A person's style gradually shifts toward security, they behave more constructively, and they
+enjoy better mental and physical health. If both partners do it, "the results can be remarkable."
+
+**Step 1 — Identify your integrated secure role model** (`PDF pp. 148–150`). Mentally review
+people in your life, past and present, who have a secure style. Recall specific images: what they
+say, how they act, what they ignore, how they behave when a partner is down. Summarise the
+characteristics you want to adopt.
+
+> [!note] Your pet as a secure role model
+> Suzanne Phillips (coauthor of *Healing Together*) points out that we perceive pets as selfless
+> and loving despite their many misdemeanours. We don't assume they're acting purposely to hurt
+> us, don't hold grudges, greet them warmly after a rough day, and stick by them no matter what.
+> That stance is a secure resource you already have access to. `PDF p. 149–150`
+
+**Step 2 — Reshape your working models via the Relationship Inventory** (`PDF pp. 150–158`).
+"Working model" = your basic belief system about romantic relationships. The inventory is a
+seven-column exercise: recall a recurring painful situation, log your thoughts, emotions and
+actions, then **translate them into attachment terms** (protest behavior? deactivation?), then
+identify how the reaction hurts you, then design a secure alternative using a role model.
+
+**Common anxious thoughts** (`PDF pp. 153–154`) — a checklist worth memorising:
+
+- Mind reading: *That's it, I know s/he's leaving me.*
+- *I'll never find anyone else.*
+- *I knew this was too good to last.*
+- All-or-nothing: *I've ruined everything, there's nothing I can do to mend the situation.*
+- *S/he can't treat me this way! I'll show him/her!*
+- *I have to talk to or see him/her right now.*
+- *S/he'd better come crawling back to beg my forgiveness.*
+- *Maybe if I look drop-dead gorgeous or act seductive, things will work out.*
+- *S/he is so amazing, why would s/he want to be with me anyway?*
+- Remembering all the good things after calming down; recalling only the bad things while fighting
+
+**Common avoidant thoughts** (`PDF pp. 155–156`):
+
+- All-or-nothing: *I knew s/he wasn't right for me, this proves it!*
+- Overgeneralising: *I knew I wasn't made to be in a close relationship.*
+- *S/he's taking over my life, I can't take it!*
+- *I need to get out of here, I feel suffocated.*
+- *If s/he was "the one" this kind of thing wouldn't happen.*
+- *When I was with (phantom X) this wouldn't have happened.*
+- Malicious intent: *S/he's really out to annoy me, it's so obvious.*
+- *S/he just wants to tie me down, this isn't true love.*
+- *Ugh, s/he's so needy! It's pathetic.*
+
+**Attachment principles at play** (`PDF p. 157`):
+
+| Anxious | Avoidant |
+|---|---|
+| Protest behavior | Deactivating strategies |
+| Activating strategies | Mistaking self-reliance for independence |
+| Putting your partner on a pedestal | Inflating your own importance while putting your partner down |
+| Feeling small and inferior by comparison | Seeing only the negative, ignoring the positive |
+| Remembering only the best after a fight | Assuming malicious intent |
+| **Mistaking an activated attachment system for love** | Disregarding the partner's emotional cues |
+| Living in the danger zone | Yearning for the phantom ex |
+| Addicted to the highs and lows | Fantasising about "the one" |
+
+**Examples of secure principles** (`PDF p. 158`): be available · don't interfere · act
+encouragingly · communicate effectively · don't play games · view yourself as responsible for your
+partner's well-being · wear your heart on your sleeve · maintain focus on the problem · don't
+generalize during conflict · **douse the flame before it becomes a forest fire** — attend to upsets
+before they escalate.
+
+**The ADP** — an *attachment-designated person*, a family member, friend or therapist who knows
+your patterns and can be turned to when your judgment is clouded by activation or deactivation.
+`PDF p. 158`
+
+**Two worked interventions:**
+
+| Case | The intervention | Result |
+|---|---|---|
+| **Georgia & Henry — the text message** `PDF pp. 160–165` | Georgia's activated system needed daytime contact; Henry resented the nagging. Solution: Henry sends a pre-written "thinking of you" text whenever he thinks of her. | Georgia calmed and concentrated better; Henry felt less resentful. **"At night when they met, the tension was gone and the neediness and hostility were no longer there."** |
+| **Sam & Grace — the toothpaste** `PDF pp. 165–166` | Sam, avoidant, felt his sanctuary was invaded when Grace moved in. He exploded over toothpaste squeezed from the middle. | On reflection he recognised the real issue was the loss of autonomy, not the toothpaste. |
+
+**Make it an ongoing process** (`PDF p. 170`) — enter new information whenever a concern or
+conflict arises, and also make time for fun and physical closeness. Sue Johnson's EFT work
+supports the premise: creating true security and recognising emotional dependence is the best way
+to improve a romantic bond.
+
+> "When you build a secure relationship, both individuals win: If you are the anxious partner, you
+> get the closeness you crave, and if you're the avoidant partner, you'll enjoy much more of the
+> independence you need." `PDF p. 170`
+
+**If security is not reached** (`PDF pp. 170–173`): the clashes are not going away. Knowing this
+changes your self-perception — you stop blaming yourself for the relationship problems, because
+you understand your partner "will always find areas of contention as a way of maintaining
+distance… no matter whom s/he is with." `PDF p. 171`
+
+> [!warning] "Indifference does not connote security"
+> Avoidants look unhurt because withdrawal is one-sided and needs no cooperation. But they actively
+> suppress attachment needs and report being less happy — they just blame their partner for it.
+> `PDF p. 171`
+
+**Deciding to let go of the dream** (`PDF pp. 172–174`) — the pragmatic option. People who live
+in relative peace with colliding intimacy needs adopt these strategies:
+
+- Admit that in certain areas the mate is never going to be an active partner, and stop urging
+  them to change
+- Stop taking personal offence when pushed away; accept it as their nature
+- Learn to do things on their own that they previously expected to do together
+- Engage with like-minded friends in activities the mate won't join
+- Learn to be thankful for what the mate *does* do and overlook what they don't
+
+> "The compromise is in no way mutual; it is in fact wholly one-sided." `PDF p. 173`
+
+The authors' verdict on whether to take this route: **it depends.** In a long-standing relationship
+you want to keep, yes — your satisfaction will be lower than people without such battles, but
+higher than relitigating them daily. **In a relatively new or uncommitted relationship already
+full of intimacy collisions, think long and hard about making so many concessions.**
+`PDF p. 174`
+
+### 6.3 Breaking Up `Ch. 10 · PDF pp. 175–191`
+
+The chapter opens with three incidents (`PDF p. 175`) that are not conflicts but cruelty: Tom
+snapping *"What the hell are you staring at?"* at Clay on their anniversary; Gary walking ahead
+of Sue in Guatemala making snide comments about her pace; a husband telling Pat after sex that
+*"the greatest thing about it was that it could have just been anyone, a complete stranger."*
+
+**Life in the inner circle** (`PDF pp. 183–184`) — the sharpest diagnostic in the book. Craig was
+"a great guy" to everyone and cruel to Marsha, the person closest to him.
+
+> "Marsha wasn't aware that Craig treated her so badly not in spite of her being closest **but
+> because she was closest**." `PDF p. 183`
+
+**Nine signs you have become "the enemy"** (`PDF pp. 183–184`):
+
+- You are ashamed to let friends and family know how your partner really treats you
+- You are surprised when people tell you how sweet, nice, or considerate your mate is
+- You listen in on your partner's conversations to learn what is really going on in their life
+- Your partner often consults other people, rather than you, about important issues
+- In an emergency, you feel uncertain your partner will drop everything to be there
+- It is more important to your partner to make a good impression on strangers than on you
+- You're surprised when you see friends being treated considerately by their partners
+- You are the person most likely to be insulted or put down by your mate
+- Your emotional and physical health are low on your partner's priority list
+
+**The inner circle when you are treated like royalty** (`PDF p. 184`) — the contrast: your
+well-being comes second to none; you are confided in first; your opinion matters most; you feel
+admired and protected; your need for closeness is rewarded with even more closeness. "It does
+exist and it's not even a rare occurrence. After all, secure people make up over 50 percent of the
+population."
+
+**The smoking guns in Marsha & Craig's story** (`PDF p. 185`) — all within the first weeks and
+months: he ignored her at track practice; tried to hide they were a couple; was surprised she
+stopped seeing her ex; made devaluing remarks; compared her unfavourably to his phantom ex;
+responded to her worries in ways that made her feel worse. **"Most important, in all of these
+actions, he conveyed a strong message that he was not able to properly take care of Marsha's
+emotional needs."**
+
+**A word about sex** (`PDF p. 181`) — avoidants often use sex to distance themselves. It doesn't
+necessarily mean cheating.
+
+**The rebound effect** (`PDF pp. 186–187`):
+
+- Severing an attachment bond is more excruciating than being mistreated, because the attachment
+  system evolved to discourage being alone
+- **The same brain areas that light up when you break a leg are activated when you split up**
+- An activated attachment system floods you with positive memories of the few good times and makes
+  you forget the multitude of bad ones — *"You'll recall how sweet he or she was to you the other
+  day when you were distressed and conveniently forget that he or she was the one to hurt you in
+  the first place."*
+
+**Returning to the scene of the crime** (`PDF pp. 187–188`) — Myron Hofer's rat-pup studies:
+separated pups showed lowered activity, heart rate and growth hormone. Warming them fixed one
+symptom, feeding another, brushing another. **Only reunion with the mother alleviated all at once.**
+For humans it's the same: "just being in the same room is enough to entirely relieve the anxiety in
+a way that no other single friend or family member can."
+
+> "Anxious people may take a very long time to get over a bad attachment, and they don't get to
+> decide how long it will take. Only when every single cell in their body is completely convinced
+> that there is no chance that their partner will change… will they be able to deactivate and let
+> go." `PDF p. 188`
+
+**When deactivating strategies are a good thing** (`PDF pp. 188–189`) — Marsha's last year with
+Craig, when she stopped crying and began noticing his faults, was an anxious person using
+deactivation. It is a *necessary* process for getting someone out of your system — it just
+doesn't guarantee immunity from the rebound effect.
+
+**Nine strategies for surviving a breakup** (`PDF pp. 189–191`):
+
+1. **Ask what life is like for you in the inner circle.** If you can't decide, ask whether you are
+   treated like royalty or like the enemy. If the enemy — it's time to go.
+2. **Build a support network ahead of time.** Open up to friends and family about what the
+   relationship is really like.
+3. **Find a comforting, supportive place to stay for the first few nights.** The temptation to
+   rebound is very strong.
+4. **Get your attachment needs met in other ways.** Massage, exercise, comforting food. The more
+   you quiet the attachment system, the less painful the separation.
+5. **Don't be ashamed if you slip up and go back.** Be compassionate with yourself — "the worse
+   you feel about yourself, the more you'll want to go back to the false safety."
+6. **If you're having a hard time, don't feel guilty. The pain is real.** "You would if you had a
+   broken leg!"
+7. **When flooded with positive memories, ask a close friend for a reality check.**
+8. **Deactivate: write down all the reasons you wanted to leave.** Re-read when invasive positive
+   memories creep in.
+9. **Know that it will pass.**
+
+---
+
+## 7. Part Four — The Secure Way
+
+### 7.1 Effective Communication `Ch. 11 · PDF pp. 193–212`
+
+The book's most transferable skill. Effective communication works because attachment needs are
+**specific, and they are neither good nor bad** — "they simply are what they are." Anxious people
+need closeness and constant reassurance; avoidants need distance and separateness.
+`PDF p. 196`
+
+**Two goals** (`PDF pp. 196–197`):
+
+1. **To choose the right partner.** "Your date's response to effective communication can reveal
+   more in five minutes than you could learn in months of dating without this kind of discourse."
+   If they show a sincere wish to understand your needs and put your well-being first, the future
+   has promise. If they brush your concerns aside or make you feel inadequate, foolish or
+   self-indulgent — you're probably incompatible.
+2. **To make sure your needs are met**, new or long-standing. Spelling out needs removes the
+   guesswork.
+
+**The reframe that makes it work** (`PDF p. 197`): if you need a lot of reassurance, *stating it as
+a given* means you don't come off as weak or needy but as self-confident and assertive. It also
+provides a **role model** for your partner — you set the tone that both can be honest and that each
+has "the sacred responsibility to look out for the other's well-being."
+
+**When to use it** (`PDF p. 205`):
+
+| If you are… | The trigger |
+|---|---|
+| **Anxious** | When you feel you are starting to resort to protest behavior — on the verge of not answering calls, threatening to leave, acting out. Stop, calm down thoroughly (which "can sometimes take a day or two"), then communicate the real need instead. |
+| **Avoidant** | When you feel an irrepressible need to bolt. Explain that you need space, and propose alternatives that take your partner's needs into account. |
+
+**It's never too late** (`PDF pp. 205–206`) — Larry lashed out at Sheila for going to the gym,
+immediately knew it was unfair, later recognised the real message (a stressful work e-mail had
+made him want her close), apologised and explained. "With a receptive partner, effective
+communication, even when employed late in the game, can diffuse a stressful situation."
+
+> [!tip] The Five Principles of Effective Communication
+> `Ch. 11 · "The Five Principles of Effective Communication" · PDF pp. 206–207`
+>
+> 1. **Wear your heart on your sleeve.** Be genuine and completely honest. "Be emotionally brave!"
+> 2. **Focus on your needs.** Use verbs like *need, feel, want* — not the partner's shortcomings.
+>    - "I need to feel confident in the relationship. When you chat up the waitress, I feel like I'm
+>      on thin ice."
+>    - "I feel devalued when you contradict me in front of your friends. I need to feel that you
+>      respect my opinions."
+>    - "I want to know I can trust you. When you go to bars with your friends, I worry a lot that
+>      you'll cheat on me."
+> 3. **Be specific.** General terms lower your partner's chances of getting it right.
+> 4. **Don't blame.** Never make your partner feel selfish, incompetent or inadequate. Don't do it
+>    while you're on the verge of exploding — that is "a contradiction in terms."
+> 5. **Be assertive and nonapologetic.** "Your relationship needs are valid — period."
+
+**A new Miranda's Law of Dating** (`PDF pp. 207–208`) — disclose your terms early. Jena, afraid
+of sounding desperate, hid her wish for marriage and children for years. At 40 she told
+first-date partners exactly what she wanted. She drove some away and met Nate, who wanted the
+same thing and found her directness refreshing.
+
+**Getting started — write a script** (`PDF pp. 209–210`). Don't attempt it while upset. Ignore
+friends who suggest indirect methods like making your partner jealous. Ask your ADP or a secure
+friend to help compose it. Then:
+
+1. *Why do I feel uneasy or insecure in this relationship? What specific actions make me feel
+   this way?*
+2. *What specific actions would make me feel more secure and loved?*
+3. *Which of these am I most comfortable raising first?* → write a short script around that.
+
+> "Even with effective communication, some problems won't be solved immediately. What's vital is
+> your partner's response — whether he or she is concerned about your well-being, has your best
+> interests in mind, and is willing to work on things." `PDF p. 212`
+
+**Two worked cases:**
+
+| Case | The move | The result |
+|---|---|---|
+| **Greg & Monique — the Fourth of July** `PDF pp. 203–204` | Greg, anxious, dropped hints instead of asking. Then: *"I'd like to spend the Fourth of July together. Would you like to come with me and my friends or would you prefer that I join you?"* | Monique hadn't thought to invite him and happily agreed. **"You win either way"** — even a rebuff would have exposed a real smoking gun. |
+| **Tina & Serge — the kiss** `PDF p. 196` | Tina flirtatiously asked for a kiss | Awkward moment, then a breakthrough. Her directness brought them closer physically and emotionally. |
+
+### 7.2 Five Secure Principles for Conflict `Ch. 12 · PDF pp. 213–233`
+
+**Can fighting make us happier?** (`PDF p. 213`) — The belief that good relationships fight little
+is unsubstantiated. All couples fight, including secure ones. What differentiates couples is not
+*how much* they disagree but *how* they disagree and *what about*.
+
+**Two kinds of conflict** (`PDF pp. 213–214`):
+
+| Type | Description |
+|---|---|
+| **Bread-and-butter** | Inevitable disputes of shared daily life — which channel, what temperature, Chinese or Indian. **These are good for you** — they force you to live in relation to someone else and learn to compromise. Solitary confinement is one of the cruelest punishments because we're social creatures. |
+| **Intimacy-centered** | Conflicts about closeness itself. These are the dangerous ones. |
+
+> [!tip] The Five Secure Principles for Resolving Conflict
+> `Ch. 12 · "The Secure Principles for Making Conflict Work" · PDF p. 215`
+>
+> 1. **Show basic concern for the other person's well-being.**
+> 2. **Maintain focus on the problem at hand.**
+> 3. **Refrain from generalizing the conflict.**
+> 4. **Be willing to engage.**
+> 5. **Effectively communicate feelings and needs.**
+
+| Principle | The case | The lesson |
+|---|---|---|
+| 1. Basic concern | **Frank & Sandy — the Berkshires cottage** | Sandy hates the summer house, Frank loves it. They found a system: when Frank seems overwhelmed by city life they go to the woods; when Sandy is overwhelmed by travel they stay in the city. "We often view conflict as a zero-sum game… But our happiness is actually dependent on our mate's and vice versa. The two are inextricable." `PDF pp. 215–216` |
+| 2. Focus on the problem | **George's messy apartment** | Kelly, anxious, leapt to accusations. George stayed on the actual issue and invited her in the next evening — "Welcome, welcome, welcome!" Creasey & Hesson-McInnis found secures are better able to understand the partner's perspective and maintain focus. `PDF pp. 216–217` |
+| 3. Don't generalize | **Terry & Alex — the shopping trip** | Thirty years of the same fight. They never disparage or generalise — never escalating to *"I've had it with you."* The fix is structural: change the system, not the person. `PDF pp. 217–218` |
+| 4. Be willing to engage | All three cases | The secure partner stays "present" physically and emotionally. Had George withdrawn, or Frank and Sandy dug in, there would be no resolution. `PDF p. 218` |
+| 5. Communicate needs | **Rebecca & Tom — the sister-in-law** | Rebecca's attachment system was activated by an absent week; instead of saying so she called Tom selfish and insisted he come. The effective version: *"I know you hate going to my sister's, but it would mean the world to me if you could come this one time. I've hardly seen you all week and I don't want to miss out on any more time together."* `PDF p. 219` |
+
+> "Effectively expressing your emotional needs is even better than the other person magically
+> reading your mind." `PDF p. 219`
+
+**Attachment biology 101** (`PDF p. 220`) — oxytocin strengthens attachment, increases trust and
+cooperation, and rises with orgasm and cuddling. By forgoing closeness we miss the oxytocin boost,
+"making us less agreeable to the world around us and more vulnerable to conflict." Skipping a
+Sunday morning cuddle to catch up on work may be a bad trade: "This small act might be enough to
+immunize your relationship against conflict for the next few days."
+
+**Why insecure people don't approach conflict head-on** (`PDF p. 221`) — both styles share a
+**basic belief in the partner's unavailability** and difficulty expressing needs. Anxious people
+use protest behavior (accusations, crying, silent treatment) because they feel they must "really
+leave their mark in order to be heard." Avoidants shut down and use deactivating strategies. Creasey,
+Kershaw & Boston found both anxious and avoidant people use fewer positive conflict-resolution
+tactics, express more aggression, and tend more toward withdrawal and escalation than secures.
+
+**Truths to hold during a fight** (`PDF p. 224`):
+
+- A single fight is not a relationship breaker
+- Express your fears — don't let them dictate your actions
+- Don't assume you are to blame for your partner's bad mood. It is most likely not because of you
+- Trust that your partner will be caring and responsive, and express your needs
+- Don't expect your partner to know what you're thinking. If you haven't told them, they don't know
+- Don't assume you understand what your partner means. When in doubt, ask
+
+> "It's always more effective to assume the best in conflict situations. Expecting the worst — which
+> is typical of people with insecure attachment styles — often acts as a self-fulfilling prophecy."
+> `PDF p. 224`
+
+**Six insecure conflict strategies to avoid** (`PDF p. 225`):
+
+1. Getting sidetracked from the real problem
+2. Neglecting to effectively communicate your feelings and needs
+3. Reverting to personal attacks and destructiveness
+4. Reacting "tit for tat" to a partner's negativity with more negativity
+5. Withdrawing
+6. Forgetting to focus on the other's well-being
+
+**Paul & Jackie's kid-sized problem** (`PDF pp. 221–223`) — the chapter's worked example of
+hitting nearly every "don't" in one dispute. Paul, avoidant, doesn't want his kids to meet someone
+unless it's very serious, and never reciprocates love declarations. It doesn't occur to him to ask
+whether being separated every other weekend bothers Jackie. Jackie, anxious, stops raising it
+because she fears being "just not worth the effort." Neither can see beyond their own hurt.
+
+> **Rule of thumb:** "Sensitive topics — like meeting a partner's children — should always be on
+> the table. Assume that they're important, even if they aren't raised." `PDF p. 223`
+
+---
+
+## 8. The Epilogue — Three Misconceptions `PDF pp. 234–237`
+
+The authors watched a boy-meets-girl film in which a man pursues a woman who tells him from the
+start she isn't looking for anything serious, strings him along, then marries someone else — and
+found themselves rooting for the couple, "even we, with our professional understanding of the
+science behind romantic behavior, had reverted to our old—and very unhelpful—beliefs."
+`PDF pp. 234–235`
+
+**73%** of over 300 university students surveyed were willing to sacrifice the majority of their
+life goals for a romantic relationship. `PDF p. 234`
+
+| Misconception | The correction |
+|---|---|
+| **Everyone has the same capacity for intimacy** | People have very different capacities. The belief that finding "the one" transforms a person into an adoring, faithful, supportive partner is false. "When one person's need for closeness is met with another person's need for independence and distance, a lot of unhappiness ensues." `PDF p. 235` |
+| **Marriage is the be-all and end-all** | Marriage is not proof of the power of love to transform. Mismatched attachment styles produce great unhappiness in marriage "even for people who love each other greatly." `PDF pp. 235–236` |
+| **We alone are responsible for our emotional needs** | When a partner "Mirandizes" you — renouncing responsibility for your well-being — it's tempting to accept the terms because they warned you. "**In a true partnership, both partners view it as their responsibility to ensure the other's emotional well-being.**" `PDF p. 236` |
+
+> "What we learned from watching the film is just how hard it is to let go of concepts we've
+> believed in our entire lives — no matter how unhelpful they've been. But jettisoning these ideas
+> is a necessary step." `PDF p. 236`
+
+---
+
+## 9. The Recurring Laws
+
+| Law | Statement | Where it appears |
+|---|---|---|
+| **Dependency is biology** | Once attached, two people form one physiological unit | `Ch. 2 · PDF p. 29–30` |
+| **The dependency paradox** | More effectively dependent → more independent and daring | `Ch. 2 · PDF p. 25, 31` |
+| **Secure base** | The knowledge that someone is reliably there is what permits exploration and risk | `Ch. 2 · PDF p. 32–33`; `Ch. 7 · PDF p. 130–131` |
+| **Activation vs deactivation** | Anxious people seek closeness to restore safety; avoidants suppress the need to restore autonomy | `Ch. 5 · PDF p. 80`; `Ch. 6 · PDF p. 112` |
+| **Stable but plastic** | 70–75% stay in category; 25–30% change | `Ch. 3 · PDF p. 39`; `Ch. 7 · PDF p. 130`; `Ch. 9 · PDF p. 148` |
+| **Secure buffering** | One secure partner raises the insecure partner's functioning to secure levels | `Ch. 7 · PDF p. 124` |
+| **Activation ≠ passion** | An activated attachment system feels like love and isn't | `Ch. 5 · PDF p. 90, 95`; `Ch. 9 · PDF p. 157` |
+| **We learn to love through rejection** | Withdrawal triggers anxiety; the anxious reads it as their fault and tries harder | `Ch. 5 · PDF p. 90`; `Ch. 8 · PDF p. 142` |
+| **The trap self-reinforces** | Each style's response confirms the other's worst belief | `Ch. 8 · PDF p. 142, 145–147` |
+| **Inner circle inversion** | Avoidants treat the closest person worst | `Ch. 8 · PDF p. 144`; `Ch. 10 · PDF p. 183` |
+| **Indifference ≠ security** | Avoidants look unhurt but are less happy | `Ch. 6 · PDF p. 107`; `Ch. 9 · PDF p. 171` |
+| **The response is the diagnostic** | How a partner responds to a clear need tells you everything | `Ch. 4 · PDF p. 66`; `Ch. 11 · PDF p. 196–197` |
+| **Breakup = physical pain** | The same brain areas activate as when breaking a leg | `Ch. 10 · PDF p. 186` |
+| **Reunion relieves everything** | Only the attachment figure relieves all separation distress at once | `Ch. 10 · PDF p. 187–188` |
+| **How you fight > how much you fight** | Bread-and-butter conflict is healthy; intimacy conflict is corrosive | `Ch. 12 · PDF p. 213–214` |
+| **Assume the best** | Expecting the worst is a self-fulfilling prophecy | `Ch. 12 · PDF p. 224` |
+
+---
+
+## 10. Full Strategy Index
+
+<details>
+<summary><strong>Introduction — The New Science of Adult Attachment (PDF pp. 10–23)</strong></summary>
+
+- Is Love Enough? · PDF p. 12
+- From the Therapeutic Nursery to a Practical Science of Adult Love · PDF p. 14
+- The Secure, the Anxious, and the Avoidant · PDF p. 15
+- Where Do Attachment Styles Come From? · PDF p. 16
+- Tamara and Greg: A Fresh Perspective · PDF p. 16
+- Evolutionary Ties · PDF p. 18
+- Protest Behavior in the Digital Age · PDF p. 19
+- From Theory to Practice — Developing Specific Attachment-Based Interventions · PDF p. 21
+- Applied Adult Attachment (the methodology) · PDF p. 21
+- Putting Insights into Action · PDF p. 22
+- Going Forward · PDF p. 23
+
+</details>
+
+<details>
+<summary><strong>Ch. 1–2 — Decoding Relationship Behavior / Dependency Is Not a Bad Word (PDF pp. 11–37)</strong></summary>
+
+**Ch. 1 · Decoding Relationship Behavior** — PDF p. 11
+- Three opening problem statements (anxious / avoidant / lonely spouse) · PDF p. 11
+
+**Ch. 2 · Dependency Is Not a Bad Word** — PDF p. 24
+- We've Come a Long Way (But Not Far Enough) · PDF p. 25
+- Attachment Needs: They're Not Just for Children · PDF p. 27
+  - Hazan & Shaver "love quiz" (Rocky Mountain News, late 1980s) · PDF p. 27
+- The Codependency Myth · PDF p. 28
+- The Biological Truth · PDF p. 29
+  - Coan / Davidson / Schaefer fMRI hand-holding study · PDF pp. 29–30
+- The "Dependency Paradox" · PDF p. 30
+- The Strange Situation Test · PDF p. 32
+- A Secure Base for Grown-Ups · PDF p. 33
+  - Feeney (Carnegie Mellon) goals-support study · PDF pp. 33–34
+- Finding the Right Person to Depend On · PDF p. 34
+  - Baker (Toronto) marriage and blood-pressure study · PDF pp. 34–35
+- Using This Book · PDF p. 36
+
+</details>
+
+<details>
+<summary><strong>Part One — Your Relationship Toolkit (PDF pp. 38–76)</strong></summary>
+
+**Ch. 3 · Step One: What Is My Attachment Style?** — PDF p. 39
+- Which Attachment Style Am I? (ECR-based questionnaire) · PDF pp. 39–45
+  - Category A = anxious, Category B = secure, Category C = avoidant · PDF p. 45
+- What If I'm Still Not Sure? · PDF p. 45
+- The Two Attachment Dimensions · PDF pp. 46–47
+
+**Ch. 4 · Step Two: Cracking the Code — What Is My Partner's Style?** — PDF p. 50
+- Questionnaire: Determining Your Partner's Attachment Style · PDF p. 52
+  - Scoring key (1–3) · PDF p. 52
+  - Group A · PDF p. 52
+  - Group B · PDF p. 56
+  - Group C · PDF p. 59
+  - Scoring key · PDF p. 62
+- The Golden Rules for Deciphering Attachment Styles · PDF p. 64
+  - 1. Determine whether s/he seeks intimacy and closeness · PDF pp. 64–65
+  - 2. Assess how preoccupied s/he is / sensitivity to rejection · PDF p. 65
+  - 3. Don't rely on one "symptom" · PDF p. 66
+  - 4. Assess his/her reaction to effective communication · PDF pp. 66–67
+  - 5. Listen for what is not said or done · PDF p. 67
+- Cracking Others' Attachment Style Cheat Sheet · PDF p. 67
+- Deciphering Attachment Styles Workshop (6 cases) · PDF p. 70
+
+</details>
+
+<details>
+<summary><strong>Part Two — The Three Attachment Styles in Everyday Life (PDF pp. 77–137)</strong></summary>
+
+**Ch. 5 · Living with a Sixth Sense for Danger: The Anxious Attachment Style** — PDF p. 78
+- You're Only as Troubled as the Relationship You're In (Emily & David) · PDF p. 78
+- A Sensitive Attachment System · PDF p. 79
+  - Fraley / Niedenthal "morph movie" study · PDF p. 80
+- Activating Strategies (list) · PDF p. 81
+- Protest Behavior — Letting Your Attachment System Get the Best of You (7 categories) · PDF pp. 86–87
+- The Working of the Attachment System · PDF p. 82
+- The Attachment System: Finding Your Way to the Comfort Zone · PDF p. 82
+- Living in the Comfort Zone: Ryan and Shauna · PDF p. 84
+- The Secret to Finding a Good Relationship If You Are Anxious · PDF pp. 88–89
+- Gravitational Pull? (Pietromonaco & Carnelley; Simpson) · PDF p. 89
+- The Emotional Roller Coaster · PDF p. 90
+- The Law of Large Numbers — Why You Are More Likely to Meet Avoidants · PDF p. 92
+- What Happens When You Do Meet Someone Secure? · PDF p. 93
+- If You're Anxious, You Should Be Dating Someone Secure Because: · PDF p. 95
+- What Happens When You Follow Common Dating Advice? · PDF p. 95
+- A Coaching Session for the Anxious Attachment Style on a Date · PDF p. 96
+  - 1. Acknowledge and accept your true relationship needs · PDF p. 97
+  - 2. Recognize and rule out avoidant prospects early on · PDF p. 97
+  - Smoking Guns That Indicate You're Dating Someone Avoidant · PDF p. 97
+  - 3. Be your authentic self and use effective communication · PDF p. 98
+  - 4. The abundance philosophy · PDF p. 100
+- A Final Word · PDF p. 104
+
+**Ch. 6 · Keeping Love at Arm's Length: The Avoidant Attachment Style** — PDF p. 105
+- The Lonesome Traveler (Chris McCandless, *Into the Wild*) · PDF p. 105
+- Flying Solo? · PDF p. 107
+- Together But Apart: The Compromise That Satisfies No One · PDF p. 110
+- Deactivating Strategies — Your Everyday Toolkit (list) · PDF p. 112
+- Thought Patterns That Leave You Out in the Cold · PDF p. 113
+  - Mistaking Self-Reliance for Independence · PDF p. 113
+  - Seeing the Worm Instead of the Apple (Mikulincer, Florian & Hirschberger) · PDF p. 114
+- Caution: Read the Signs (Simpson & Rholes, empathic accuracy) · PDF p. 116
+- Longing for the Phantom Ex, Looking for "The One" · PDF p. 117
+  - The Phantom Ex · PDF p. 118
+  - The Power of "The One" · PDF p. 119
+- Can Avoidants Change? · PDF p. 119
+- Coaching Session: Eight Things You Can Start Doing Today · PDF p. 120
+  1. Learn to identify deactivating strategies · PDF p. 120
+  2. De-emphasize self-reliance, focus on mutual support · PDF p. 121
+  3. Find a secure partner · PDF p. 121
+  4. Be aware of your tendency to misinterpret behaviours · PDF p. 121
+  5. Make a relationship gratitude list · PDF p. 121
+  6. Nix the phantom ex · PDF p. 122
+  7. Forget about "the one" · PDF p. 122
+  8. Adopt the distraction strategy · PDF p. 122
+
+**Ch. 7 · Getting Comfortably Close: The Secure Attachment Style** — PDF p. 123
+- The Secure Buffering Effect (Keelan, Dion & Dion) · PDF p. 123
+- Tell Me, Is It Magic? · PDF p. 124
+- When Threat Goes Undetected · PDF p. 126
+- Secure traits (list) · PDF pp. 127–128
+- Where Does This "Talent" Come From? · PDF p. 128
+  - Atkinson meta-analysis (41 studies, 2,000+ pairs) · PDF p. 129
+  - Twin studies · PDF p. 129
+  - 70–75% stability · PDF p. 130
+- Tapping Into the Secure Mind-set — Creating a Secure Base · PDF p. 130
+  - Be available / Don't interfere / Encourage (Feeney & Thrush, 2010) · PDF p. 131
+- It's Not Me, It's You — Choosing a Partner (Tanya) · PDF p. 132
+- Finding the Right Partner — the Secure Way · PDF p. 133
+- Does This Mean That Secures Are Immune to Relationship Problems? · PDF p. 134
+- How Can You Tell If Things Have Gone Too Far? · PDF p. 136
+- A Final Word of Recognition for the Secures of This World · PDF p. 137
+
+</details>
+
+<details>
+<summary><strong>Part Three — When Attachment Styles Clash (PDF pp. 138–191)</strong></summary>
+
+**Ch. 8 · The Anxious-Avoidant Trap** — PDF p. 139
+- The Dirty Laundry (Janet & Mark) · PDF p. 139
+- A Romantic Bed-and-Breakfast in Vermont (Susan & Paul) · PDF p. 140
+- When Facebook and "Abandonment" Issues Meet · PDF p. 141
+- The Nuts and Bolts of the Anxious-Avoidant Trap · PDF p. 142
+- Telltale Signs of the Anxious-Avoidant Trap (6 signs) · PDF p. 144
+- Why Are Intimacy Differences So Difficult to Reconcile? · PDF p. 145
+  - Differences spill into every area of life · PDF p. 145
+  - Resolution itself creates too much intimacy · PDF p. 146
+  - With every clash the anxious person loses ground · PDF p. 146
+
+**Ch. 9 · Escaping the Anxious-Avoidant Trap** — PDF p. 148
+- Security priming · PDF p. 148
+- Identifying Your Integrated Secure Role Model · PDF p. 148
+  - Your Relationship with Your Pet as a Secure Role Model (Suzanne Phillips) · PDF p. 149
+- Reshaping Your Working Models · PDF p. 150
+  - Creating Your Relationship Inventory (7 columns) · PDF p. 150
+  - Common Anxious Thoughts, Emotions, and Reactions · PDF p. 153
+  - Common Avoidant Thoughts, Emotions, and Reactions · PDF p. 155
+  - Possible Attachment Principles at Play · PDF p. 157
+  - Examples of Secure Principles · PDF p. 158
+  - The ADP (attachment-designated person) · PDF p. 158
+- The Text Message That Saved the Day (Georgia & Henry) · PDF p. 160
+- The Toothpaste Incident (Sam & Grace) · PDF p. 165
+- Make Becoming Secure an Ongoing Growth Process (Sue Johnson / EFT) · PDF p. 170
+- What If the Goal of Security Is Not Reached? · PDF p. 170
+- Deciding to Let Go of the Dream · PDF p. 174
+
+**Ch. 10 · When Abnormal Becomes the Norm: An Attachment Guide to Breaking Up** — PDF p. 175
+- Marsha's Story (Marsha & Craig) · PDF p. 176
+- Opposing Forces · PDF p. 180
+- A Word About Sex · PDF p. 181
+- Life in the Inner Circle · PDF p. 183
+  - Signs That You Have Become "The Enemy" (9 signs) · PDF p. 183
+  - The Inner Circle When You're Treated Like Royalty · PDF p. 184
+- "Smoking Guns" in Marsha and Craig's Story · PDF p. 185
+- Admitting There's a Problem · PDF p. 185
+- The Rebound Effect · PDF p. 186
+- Returning to the Scene of the Crime (Hofer's rat pups) · PDF p. 187
+- Escape from Alcatraz · PDF p. 188
+- When Deactivating Strategies Are a Good Thing · PDF p. 188
+- Surviving a Breakup (9 strategies) · PDF p. 189
+
+</details>
+
+<details>
+<summary><strong>Part Four — The Secure Way (PDF pp. 192–233)</strong></summary>
+
+**Ch. 11 · Effective Communication: Getting the Message Across** — PDF p. 193
+- Using Effective Communication to Choose the Right Partner · PDF p. 194
+- Why Use Effective Communication? (two goals) · PDF p. 196
+- Judging the Response · PDF p. 197
+- Why It Is Hard for People with an Insecure Style to Adopt Effective Communication · PDF p. 198
+  - If You're Anxious… · PDF p. 199
+  - If You Are Avoidant… · PDF p. 201
+- Using Effective Communication to Ensure Your Needs Are Met (Monique & Greg) · PDF p. 203
+- When Should I Use Effective Communication? · PDF p. 204
+- It's Never Too Late (Larry & Sheila) · PDF p. 205
+- The Five Principles of Effective Communication · PDF p. 206
+  1. Wear your heart on your sleeve · PDF p. 206
+  2. Focus on your needs · PDF pp. 206–207
+  3. Be specific · PDF p. 207
+  4. Don't blame · PDF p. 207
+  5. Be assertive and nonapologetic · PDF p. 207
+- A New Miranda's Law of Dating · PDF p. 207
+- Communicating Effectively 101 · PDF p. 208
+  - Getting Started (script exercise) · PDF p. 209
+  - Exercise: determining the topic of your script · PDF p. 209
+
+**Ch. 12 · Working Things Out: Five Secure Principles for Dealing with Conflict** — PDF p. 213
+- Can Fighting Make Us Happier? · PDF p. 213
+- Bread-and-Butter Conflicts · PDF p. 213
+- The Secure Principles for Making Conflict Work · PDF p. 214
+  - Five Secure Principles for Resolving Conflict (list) · PDF p. 215
+  - 1. Show basic concern for the other's well-being (Frank & Sandy) · PDF p. 215
+  - 2. Maintain focus on the problem at hand (George & Kelly) · PDF p. 216
+  - 3. Refrain from generalizing the conflict (Terry & Alex) · PDF p. 217
+  - 4. Be willing to engage · PDF p. 218
+  - 5. Effectively communicate feelings and needs (Rebecca & Tom) · PDF p. 219
+- Preventing Conflict — Attachment Biology 101 (oxytocin) · PDF p. 220
+- Why Insecure People Don't Approach Conflict Head-On (Creasey, Kershaw & Boston) · PDF p. 221
+- Paul and Jackie's Kid-Sized Problem · PDF p. 221
+- How to Make Secure Principles Work for You (truths to hold) · PDF p. 223
+- Insecure Conflict Strategies to Avoid (6) · PDF p. 225
+- A Workshop in Conflict Strategies · PDF p. 225
+
+</details>
+
+---
+
+## 11. Voices & Epigraphs
+
+| Quote | Attribution | Source |
+|---|---|---|
+| "All happiness or unhappiness solely depends upon the quality of the object to which we are attached by love." | Baruch Spinoza | `Ch. 5 · PDF p. 78` |
+| "The more effectively dependent people are on one another, the more independent and daring they become." | Levine & Heller, on the dependency paradox | `Ch. 2 · PDF p. 25` |
+| "Dependency is a fact; it is not a choice or a preference." | Levine & Heller | `Ch. 2 · PDF p. 29` |
+| "If you want to take the road to independence and happiness, first find the right person to depend on and travel down it with them. Once you understand this, you've grasped the essence of attachment theory." | Levine & Heller | `Ch. 2 · PDF p. 31` |
+| "You start to equate the anxiety, the preoccupation, the obsession, and those ever-so-short bursts of joy with love. What you're really doing is equating an activated attachment system with passion." | Levine & Heller | `Ch. 5 · PDF p. 90` |
+| "Don't let emotional unavailability turn you on." | Levine & Heller | `Ch. 5 · PDF p. 95` |
+| "Many avoidants confuse self-reliance with independence." | Levine & Heller | `Ch. 6 · PDF p. 114` |
+| "If you're with someone secure, they nurture you into a more secure stance." | Levine & Heller | `Ch. 7 · PDF p. 124` |
+| "The equation of a caring and sensitive parent producing a secure-for-life child is too one-dimensional." | Levine & Heller | `Ch. 7 · PDF p. 130` |
+| "Just because you can get along with anyone doesn't mean you have to." | Levine & Heller | `Ch. 7 · PDF p. 137` |
+| "Like a trap, you fall into it with no awareness, and like a trap, once you're caught, it's hard to break free." | Levine & Heller, on the anxious-avoidant trap | `Ch. 8 · PDF p. 142` |
+| "Indifference does not connote security." | Levine & Heller | `Ch. 9 · PDF p. 171` |
+| "The compromise is in no way mutual; it is in fact wholly one-sided." | Levine & Heller, on letting go of the dream | `Ch. 9 · PDF p. 173` |
+| "Marsha wasn't aware that Craig treated her so badly not in spite of her being closest but because she was closest." | Levine & Heller | `Ch. 10 · PDF p. 183` |
+| "The same areas in the brain that light up in imaging scans when we break a leg are activated when we split up with our mate." | Levine & Heller | `Ch. 10 · PDF p. 186` |
+| "You would if you had a broken leg!" | Levine & Heller, on not feeling guilty for breakup pain | `Ch. 10 · PDF p. 190` |
+| "Your relationship needs are valid — period." | Levine & Heller | `Ch. 11 · PDF p. 207` |
+| "Effectively expressing your emotional needs is even better than the other person magically reading your mind." | Levine & Heller | `Ch. 12 · PDF p. 219` |
+| "It's always more effective to assume the best in conflict situations." | Levine & Heller | `Ch. 12 · PDF p. 224` |
+| "In a true partnership, both partners view it as their responsibility to ensure the other's emotional well-being." | Levine & Heller | `Epilogue · PDF p. 236` |
+
+---
+
+## 12. Bibliography
+
+The bibliography runs `PDF pp. 242–246`. The researchers who carry the argument:
+
+| Researcher | Institution | Contribution in this book |
+|---|---|---|
+| **Mary Ainsworth** | — | The Strange Situation Test; the secure base; "secure mothers" observation |
+| **John Bowlby** | — | Attachment theory; the evolutionary basis; the secure base |
+| **Cindy Hazan & Phillip Shaver** | — | The 1980s "love quiz" establishing adult attachment styles |
+| **Kelly Brennan, Catherine Clark & Phillip Shaver** | — | The ECR questionnaire (1998); the two-dimension model |
+| **James Coan** | Affective Neuroscience Lab, University of Virginia | The fMRI hand-holding / electric-shock study |
+| **Brooke Feeney** | Carnegie Mellon Relationship Lab | Secure base in adult relationships; goals-support study |
+| **Chris Fraley & Paula Niedenthal** | Illinois Urbana-Champaign; Blaise Pascal | The "morph movie" vigilance study |
+| **Mario Mikulincer** | New School of Psychology; Interdisciplinary Center, Israel | Avoidants rating partners negatively; forgiveness in secures |
+| **Phillip Shaver** | — | Adult attachment; *Attachment in Adulthood* |
+| **Jeffry Simpson & Steve Rholes** | Minnesota; Texas A&M | Anxious women dating avoidant men; empathic accuracy |
+| **Paula Pietromonaco & Katherine Carnelley** | Massachusetts; Southampton | Avoidants prefer anxiously attached partners |
+| **Leslie Atkinson** | Ryerson | Meta-analysis of 41 studies on parent sensitivity |
+| **Garry Creasey** | Illinois State | Conflict management from an attachment perspective |
+| **Brian Baker** | Toronto | Marriage satisfaction and blood pressure |
+| **Myron Hofer** | Columbia | Rat-pup separation studies |
+| **Sue Johnson** | — | Emotionally Focused Couples Therapy |
+| **Suzanne Phillips** | — | *Healing Together*; pets as a secure resource |
+| **Omri Gillath, Silvia Bunge, Carter Wendelken** | — | fMRI study of anxious women suppressing relationship thoughts |
+
+**Worth following up:** Ainsworth & Bowlby for the origin of the theory; Mikulincer & Shaver's
+*Attachment in Adulthood* for the research in depth; Sue Johnson's *Hold Me Tight* for the
+clinical application (EFT); and Hazan & Shaver's original papers, which are short and readable.
+
+---
+
+## 13. Reading It Critically
+
+> [!warning] What this book is doing
+> This is a **self-help book built on academic research**, written by a psychiatrist and a
+> researcher, and it is unusually honest about that translation. The authors describe their own
+> method as "Applied Adult Attachment" — and they name the gap they set out to fill: the research
+> existed, "but its translation from the laboratory to daily life didn't exist."
+> `Introduction · PDF p. 21`
+>
+> Unlike most books in this genre, it is **not** selling a technique that works on everyone. Its
+> central claim is that people have genuinely different capacities for intimacy, and that no
+> amount of technique changes that. That is an unusually deflationary message for a self-help book,
+> and it is the most credible thing about it.
+
+**Where it is strong:**
+
+1. **It distinguishes bread-and-butter conflict from intimacy conflict** (`Ch. 12 · PDF p. 213`).
+   Almost no other relationship book makes this distinction, and it does most of the diagnostic
+   work. Most "we fight about the washing machine" couples are not fighting about the washing
+   machine.
+2. **The Golden Rules** (`Ch. 4 · PDF pp. 64–67`) are genuinely usable and correctly framed as
+   probabilistic — look for *patterns*, not symptoms.
+3. **The inner-circle inversion** (`Ch. 10 · PDF p. 183`) is the most useful single diagnostic in
+   the book. Being treated *worse* by the person closest to you is a structural fact, not a
+   misreading.
+4. **It is honest about the one-sidedness of the compromise.** When it recommends "letting go of
+   the dream," it says plainly that the compromise is "wholly one-sided" (`PDF p. 173`). Most
+   books would call this balance.
+5. **The "activation ≠ passion" claim** (`Ch. 5 · PDF p. 90`) is the most valuable corrective in
+   the book, and it is directly supported by the roller-coaster mechanism rather than asserted.
+6. **It takes breakup pain seriously as physical pain** (`Ch. 10 · PDF p. 186`) — a genuinely
+   important finding that most relationship writing treats as sentimentality.
+
+**Where to be careful:**
+
+1. **The four-category typology is doing a lot of work.** It is real and well-replicated across
+   many countries (`PDF p. 15`), but a self-report instrument placing people into three boxes
+   loses the continuous, dimensional reality. The authors concede this by introducing the two-axis
+   model (`PDF p. 46`) — but the rest of the book mostly uses the boxes anyway.
+2. **Self-report bias runs through the evidence.** The ECR asks people to describe themselves;
+   anxious people are already known to rate themselves more negatively and avoidants more
+   positively. Several findings the book leans on (avoidants rate partners less positively;
+   avoidants are less empathically accurate) may partly reflect reporting style rather than
+   behaviour. The authors do not address this.
+3. **The "secure buffering" finding is real but stated too strongly.** The mixed-couple result
+   (`PDF p. 124`) is an *observational* rating of interaction, not a longitudinal outcome. It does
+   not establish that a secure partner permanently raises an insecure partner's style — and the
+   book's own stability data (`PDF p. 130`) says 70–75% don't change.
+4. **The "law of large numbers" argument is clever but informal.** The three facts on
+   `PDF pp. 92–93` are individually supported, but the conclusion that avoidants are heavily
+   over-represented in *your* dating pool is an inference from population rates, not a measured
+   finding.
+5. **The advice is asymmetrically demanding.** Anxious readers are told to state their needs
+   plainly and risk rejection (`Ch. 5 · PDF p. 97`); avoidants are told to do the same but are
+   also given a gentler option — "explain that you need some space and propose alternatives"
+   (`Ch. 11 · PDF p. 205`). Both are reasonable, but the anxious path costs more.
+6. **The "let go of the dream" section is a real ethical problem.** The strategies on
+   `PDF pp. 172–173` are sound as coping, but they describe a life of unilaterally lowered
+   expectations. The authors flag it as one-sided and recommend it only for established
+   relationships, which is fair — but a reader could reasonably read it as permission to stay in
+   something that is quietly not working.
+7. **The single strongest claim is the least supported.** "In a true partnership, both partners
+   view it as their responsibility to ensure the other's emotional well-being" (`PDF p. 236`) is
+   a *normative* statement. The biology supports the *dependency* claim; the *responsibility*
+   claim is an ethical position the authors are entitled to, but it isn't what the fMRI shows.
+
+**My open questions:**
+
+- If 25–30% of adults change category and change is attributed to adult romantic relationships
+  (`PDF p. 130`), what determines whether a relationship moves you *toward* security or away
+  from it? The book says secure partners do it, but the mechanism is never specified.
+- The book frames "equating an activated attachment system with passion" as an anxious error. But
+  is the *avoidant's* experience of relief-on-return — the phantom-ex phenomenon (`PDF p. 118`) —
+  the same error mirrored? If so, both styles are misreading attachment activation as love, in
+  opposite directions, and the whole book is about a systematic misattribution.
+- Chapter 9 gives detailed instructions for *escaping* the anxious-avoidant trap. Does the book
+  ever say how often that succeeds? It describes the method carefully but never reports outcomes,
+  which is odd for a book that is otherwise scrupulous about citing studies.
+- The authors treat marriage, children, illness and money as amplifiers of intimacy differences
+  (`PDF p. 145`). Is the implication that these commitments should be delayed until attachment
+  compatibility is established — and would the authors endorse that?
+
+---
+
+## 14. Where to Start, Depending on What You Want
+
+| If you want… | Read |
+|---|---|
+| The fastest possible grasp | §1 and §2 above; then `Ch. 2 · PDF pp. 24–31` |
+| To work out **your own** style | `Ch. 3 · PDF pp. 39–47` — the ECR questionnaire and the two-axis model |
+| To work out **someone else's** style | `Ch. 4 · "The Golden Rules" · PDF pp. 64–67` |
+| To know if you're **dating an avoidant** | `Ch. 5 · "Smoking Guns" · PDF p. 98` |
+| To stop **chasing unavailable people** | `Ch. 5 · PDF pp. 89–96` — gravitational pull, roller coaster, law of large numbers, why dating advice fails |
+| To understand **your avoidant partner** | `Ch. 6 · "Deactivating Strategies" · PDF pp. 112–113` and `Ch. 6 · PDF pp. 118–119` (phantom ex, "the one") |
+| To become **more secure** | `Ch. 7 · PDF pp. 127–131` (traits, secure base) and `Ch. 9 · PDF pp. 148–158` (role model, relationship inventory) |
+| To **fight better** | `Ch. 12 · PDF p. 215` (five principles) and `PDF pp. 224–225` (truths to hold, don'ts) |
+| To **ask for what you need** | `Ch. 11 · PDF pp. 206–210` — five principles, Miranda's Law, the script exercise |
+| To decide whether to **stay or leave** | `Ch. 10 · PDF pp. 183–185` (inner circle, enemy signs) then `Ch. 9 · PDF pp. 170–174` (if security isn't reached) |
+| To **survive a breakup** | `Ch. 10 · PDF pp. 186–191` — rebound effect, rat-pup studies, nine strategies |
+| To understand **why you feel needy** | `Ch. 2 · "The Biological Truth" · PDF pp. 29–31` |
+| To understand **why you pull away** | `Ch. 6 · PDF pp. 110–119` |
+
+---
+
+*Note on pagination: this edition contains **no printed page numbers**, so all citations use PDF
+page numbers from the supplied file (268 pages). Locate by chapter and section heading if you are
+consulting a physical copy.*
